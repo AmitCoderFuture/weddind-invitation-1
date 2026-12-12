@@ -1,0 +1,2215 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubha Bibaha - Traditional Odisha Wedding Invitation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel Decorative, Cormorant Garamond, Noto Sans Oriya, Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for subtle UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        parchment: '#fdf6e3',
+                        parchmentDark: '#f4e6c3',
+                        vermilion: '#b22222',
+                        maroon: '#6b0f1a',
+                        turmeric: '#d4af37',
+                        turmericLight: '#f3d266',
+                        leafGreen: '#2e5a36',
+                        ink: '#2d1a12'
+                    },
+                    fontFamily: {
+                        decorative: ['"Cinzel Decorative"', 'serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        odia: ['"Noto Sans Oriya"', 'sans-serif'],
+                        sans: ['"Inter"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Traditional Tala Patra (Palm Leaf) & Pattachitra Paper Texture */
+        body {
+            background-color: #fdf6e3;
+            background-image:
+                radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 0),
+                radial-gradient(rgba(178, 34, 34, 0.06) 1px, transparent 0);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+            color: #2d1a12;
+            overflow-x: hidden;
+        }
+
+        /* Delicate Double-Hairline Gold Arch Card */
+        .kalinga-arch {
+            border-radius: 9999px 9999px 1.25rem 1.25rem;
+            border: 1.5px solid rgba(212, 175, 55, 0.72);
+            box-shadow:
+                0 22px 50px -15px rgba(107, 15, 26, 0.08),
+                inset 0 0 0 6px #fdf6e3,
+                inset 0 0 0 7px rgba(212, 175, 55, 0.42);
+            background: linear-gradient(180deg, rgba(255, 252, 245, 0.96) 0%, rgba(253, 246, 227, 0.96) 100%);
+        }
+
+        /* Ornate Pattachitra Double Border Frame */
+        .pattachitra-frame {
+            border: 2px solid #b22222;
+            box-shadow:
+                inset 0 0 0 4px #fdf6e3,
+                inset 0 0 0 6px #d4af37,
+                0 10px 25px -5px rgba(107, 15, 26, 0.15);
+        }
+
+        /* Sambalpuri Ikat Woven Section Divider */
+        .ikat-divider {
+            height: 14px;
+            background-image: repeating-linear-gradient(
+                90deg,
+                #6b0f1a 0px, #6b0f1a 10px,
+                #d4af37 10px, #d4af37 14px,
+                #fdf6e3 14px, #fdf6e3 18px,
+                #2e5a36 18px, #2e5a36 28px,
+                #fdf6e3 28px, #fdf6e3 32px,
+                #b22222 32px, #b22222 44px,
+                #d4af37 44px, #d4af37 48px
+            );
+            border-top: 1px solid #d4af37;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        /* Subtle Tala Patra Horizontal Lines */
+        .tala-patra-bg {
+            background-image: repeating-linear-gradient(
+                to bottom,
+                transparent 0px,
+                transparent 27px,
+                rgba(212, 175, 55, 0.18) 28px
+            );
+        }
+        /* Floating Lotus Petals Animation */
+        .petal {
+            position: fixed;
+            top: -10%;
+            z-index: 40;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(0) rotate(0deg) translateX(0);
+                opacity: 0;
+            }
+            10% { opacity: 0.75; }
+            90% { opacity: 0.75; }
+            100% {
+                transform: translateY(115vh) rotate(360deg) translateX(35px);
+                opacity: 0;
+            }
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 3D Perspective Coverflow Slider */
+        .coverflow-stage {
+            perspective: 1400px;
+            transform-style: preserve-3d;
+        }
+        .coverflow-card {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform-style: preserve-3d;
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                        opacity 0.65s ease,
+                        filter 0.65s ease,
+                        box-shadow 0.65s ease;
+            will-change: transform, opacity;
+        }
+
+        /* Photorealistic Handmade Cotton-Rag Envelope Gate */
+        .handmade-parchment-gate {
+            background-color: #f6ede0;
+            background-image:
+                radial-gradient(ellipse at 50% 42%, rgba(255, 252, 246, 0.92) 0%, rgba(242, 229, 208, 0.85) 55%, rgba(226, 209, 182, 0.95) 100%);
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .handmade-parchment-gate.is-opened {
+            opacity: 0;
+            transform: scale(1.04);
+            pointer-events: none;
+        }
+        .envelope-unit {
+            perspective: 1600px;
+        }
+        .envelope-body-3d {
+            background: linear-gradient(155deg, #f9f2e6 0%, #efe1ca 55%, #e5d2b5 100%);
+            box-shadow:
+                0 28px 55px -14px rgba(58, 34, 16, 0.32),
+                0 10px 22px -8px rgba(58, 34, 16, 0.22),
+                inset 0 1px 0 rgba(255, 255, 255, 0.85),
+                inset 0 -2px 6px rgba(138, 102, 66, 0.16);
+        }
+        .envelope-top-flap {
+            transform-origin: top center;
+            transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        .handmade-parchment-gate.is-opening .envelope-top-flap {
+            transform: rotateX(180deg);
+        }
+        .wax-seal-btn {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+        }
+        .wax-seal-btn:hover {
+            transform: translate(-50%, -50%) scale(1.06);
+        }
+        .handmade-parchment-gate.is-opening .wax-seal-btn {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.75);
+        }
+
+        /* Gentle Hanging Wedding Bells Pendulum Sway */
+        @keyframes bell-sway {
+            0%, 100% { transform: rotate(-2.5deg); }
+            50% { transform: rotate(2.5deg); }
+        }
+        .hanging-bell {
+            transform-origin: top center;
+            animation: bell-sway ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="font-serif antialiased selection:bg-vermilion selection:text-parchment overflow-x-hidden">
+
+    <!-- =========================================================
+         0. OPENING HANDMADE ENVELOPE COVER GATE
+         ========================================================= -->
+    <div id="envelope-gate"
+         onclick="unsealInvitation()"
+         class="handmade-parchment-gate fixed inset-0 z-50 flex flex-col items-center justify-center px-3 py-6 sm:p-6 overflow-hidden cursor-pointer select-none">
+
+        <!-- Hanging Brass Wedding Bells (Responsive Stepped Left & Right Positions) -->
+        <div class="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
+            <!-- Left Outer Long Bell -->
+            <div class="hanging-bell absolute top-0 left-[1%] sm:left-[4.5%] md:left-[6.5%] w-5 sm:w-10 md:w-14 max-h-[24vh] sm:max-h-[42vh]" style="animation-duration: 4.8s; animation-delay: -0.4s;">
+                <svg viewBox="0 0 60 340" class="w-full h-auto overflow-visible drop-shadow-md">
+                    <defs>
+                        <linearGradient id="bell-gold-1" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7c5310"/>
+                            <stop offset="30%" stop-color="#e8be4a"/>
+                            <stop offset="55%" stop-color="#fff0a6"/>
+                            <stop offset="80%" stop-color="#c28e23"/>
+                            <stop offset="100%" stop-color="#694208"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="30" y1="0" x2="30" y2="275" stroke="#9e711d" stroke-width="2"/>
+                    <circle cx="30" cy="48" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="59" r="3.2" fill="#d4af37"/>
+                    <circle cx="30" cy="115" r="5.5" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="127" r="3.2" fill="#d4af37"/>
+                    <circle cx="30" cy="185" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="245" r="6" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="257" r="3.5" fill="#2e5a36"/>
+                    <circle cx="30" cy="267" r="4.8" fill="none" stroke="#7c5310" stroke-width="2.2"/>
+                    <path d="M30 271 C20 271 16 282 14 298 C12 308 7 313 7 318 L53 318 C53 313 48 308 46 298 C44 282 40 271 30 271 Z" fill="url(#bell-gold-1)" stroke="#694208" stroke-width="1.1"/>
+                    <line x1="15" y1="295" x2="45" y2="295" stroke="#694208" stroke-width="1.2" opacity="0.75"/>
+                    <line x1="12" y1="311" x2="48" y2="311" stroke="#694208" stroke-width="1.4" opacity="0.85"/>
+                    <circle cx="30" cy="322" r="4.5" fill="#7c5310"/>
+                    <path d="M26.5 326 L33.5 326 L36 339 L24 339 Z" fill="#a63d1e"/>
+                </svg>
+            </div>
+
+            <!-- Left Middle Medium Bell -->
+            <div class="hanging-bell absolute top-0 left-[7.5%] sm:left-[15.5%] md:left-[17.5%] w-5 sm:w-10 md:w-12 max-h-[19vh] sm:max-h-[34vh]" style="animation-duration: 4.2s; animation-delay: -1.6s;">
+                <svg viewBox="0 0 60 255" class="w-full h-auto overflow-visible drop-shadow-md">
+                    <defs>
+                        <linearGradient id="bell-gold-2" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7c5310"/>
+                            <stop offset="30%" stop-color="#e8be4a"/>
+                            <stop offset="55%" stop-color="#fff0a6"/>
+                            <stop offset="80%" stop-color="#c28e23"/>
+                            <stop offset="100%" stop-color="#694208"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="30" y1="0" x2="30" y2="190" stroke="#9e711d" stroke-width="2"/>
+                    <circle cx="30" cy="45" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="56" r="3" fill="#d4af37"/>
+                    <circle cx="30" cy="112" r="5.5" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="162" r="5.5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="173" r="3.4" fill="#2e5a36"/>
+                    <circle cx="30" cy="182" r="4.8" fill="none" stroke="#7c5310" stroke-width="2.2"/>
+                    <path d="M30 186 C20 186 16 197 14 213 C12 223 7 228 7 233 L53 233 C53 228 48 223 46 213 C44 197 40 186 30 186 Z" fill="url(#bell-gold-2)" stroke="#694208" stroke-width="1.1"/>
+                    <line x1="15" y1="210" x2="45" y2="210" stroke="#694208" stroke-width="1.2" opacity="0.75"/>
+                    <line x1="12" y1="226" x2="48" y2="226" stroke="#694208" stroke-width="1.4" opacity="0.85"/>
+                    <circle cx="30" cy="237" r="4.5" fill="#7c5310"/>
+                    <path d="M26.5 241 L33.5 241 L36 253 L24 253 Z" fill="#a63d1e"/>
+                </svg>
+            </div>
+
+            <!-- Left Inner Short Bell -->
+            <div class="hanging-bell block absolute top-0 left-[14%] sm:left-[25.5%] md:left-[27.5%] w-5 sm:w-9 md:w-11 max-h-[14vh] sm:max-h-[26vh]" style="animation-duration: 3.7s; animation-delay: -2.4s;">
+                <svg viewBox="0 0 60 175" class="w-full h-auto overflow-visible drop-shadow-md">
+                    <defs>
+                        <linearGradient id="bell-gold-3" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7c5310"/>
+                            <stop offset="30%" stop-color="#e8be4a"/>
+                            <stop offset="55%" stop-color="#fff0a6"/>
+                            <stop offset="80%" stop-color="#c28e23"/>
+                            <stop offset="100%" stop-color="#694208"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="30" y1="0" x2="30" y2="112" stroke="#9e711d" stroke-width="2"/>
+                    <circle cx="30" cy="36" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="47" r="3" fill="#d4af37"/>
+                    <circle cx="30" cy="85" r="5.5" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="96" r="3.2" fill="#2e5a36"/>
+                    <circle cx="30" cy="105" r="4.4" fill="none" stroke="#7c5310" stroke-width="2"/>
+                    <path d="M30 109 C21 109 17 119 15 134 C13 143 8 148 8 153 L52 153 C52 148 47 143 45 134 C43 119 39 109 30 109 Z" fill="url(#bell-gold-3)" stroke="#694208" stroke-width="1.1"/>
+                    <line x1="16" y1="131" x2="44" y2="131" stroke="#694208" stroke-width="1.2" opacity="0.75"/>
+                    <line x1="13" y1="146" x2="47" y2="146" stroke="#694208" stroke-width="1.4" opacity="0.85"/>
+                    <circle cx="30" cy="157" r="4.2" fill="#7c5310"/>
+                    <path d="M27 161 L33 161 L35 172 L25 172 Z" fill="#a63d1e"/>
+                </svg>
+            </div>
+
+            <!-- Right Inner Short Bell -->
+            <div class="hanging-bell block absolute top-0 right-[14%] sm:right-[25.5%] md:right-[27.5%] w-5 sm:w-9 md:w-11 max-h-[14vh] sm:max-h-[26vh]" style="animation-duration: 3.9s; animation-delay: -1.1s;">
+                <svg viewBox="0 0 60 185" class="w-full h-auto overflow-visible drop-shadow-md">
+                    <defs>
+                        <linearGradient id="bell-gold-4" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7c5310"/>
+                            <stop offset="30%" stop-color="#e8be4a"/>
+                            <stop offset="55%" stop-color="#fff0a6"/>
+                            <stop offset="80%" stop-color="#c28e23"/>
+                            <stop offset="100%" stop-color="#694208"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="30" y1="0" x2="30" y2="122" stroke="#9e711d" stroke-width="2"/>
+                    <circle cx="30" cy="38" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="49" r="3" fill="#d4af37"/>
+                    <circle cx="30" cy="94" r="5.5" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="105" r="3.2" fill="#2e5a36"/>
+                    <circle cx="30" cy="114" r="4.4" fill="none" stroke="#7c5310" stroke-width="2"/>
+                    <path d="M30 118 C21 118 17 128 15 143 C13 152 8 157 8 162 L52 162 C52 157 47 152 45 143 C43 128 39 118 30 118 Z" fill="url(#bell-gold-4)" stroke="#694208" stroke-width="1.1"/>
+                    <line x1="16" y1="140" x2="44" y2="140" stroke="#694208" stroke-width="1.2" opacity="0.75"/>
+                    <line x1="13" y1="155" x2="47" y2="155" stroke="#694208" stroke-width="1.4" opacity="0.85"/>
+                    <circle cx="30" cy="166" r="4.2" fill="#7c5310"/>
+                    <path d="M27 170 L33 170 L35 181 L25 181 Z" fill="#a63d1e"/>
+                </svg>
+            </div>
+
+            <!-- Right Middle Medium Bell -->
+            <div class="hanging-bell absolute top-0 right-[7.5%] sm:right-[15.5%] md:right-[17.5%] w-5 sm:w-10 md:w-12 max-h-[19vh] sm:max-h-[34vh]" style="animation-duration: 4.5s; animation-delay: -2.8s;">
+                <svg viewBox="0 0 60 250" class="w-full h-auto overflow-visible drop-shadow-md">
+                    <defs>
+                        <linearGradient id="bell-gold-5" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7c5310"/>
+                            <stop offset="30%" stop-color="#e8be4a"/>
+                            <stop offset="55%" stop-color="#fff0a6"/>
+                            <stop offset="80%" stop-color="#c28e23"/>
+                            <stop offset="100%" stop-color="#694208"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="30" y1="0" x2="30" y2="185" stroke="#9e711d" stroke-width="2"/>
+                    <circle cx="30" cy="44" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="55" r="3" fill="#d4af37"/>
+                    <circle cx="30" cy="108" r="5.5" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="158" r="5.5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="169" r="3.4" fill="#2e5a36"/>
+                    <circle cx="30" cy="178" r="4.8" fill="none" stroke="#7c5310" stroke-width="2.2"/>
+                    <path d="M30 182 C20 182 16 193 14 209 C12 219 7 224 7 229 L53 229 C53 224 48 219 46 209 C44 193 40 182 30 182 Z" fill="url(#bell-gold-5)" stroke="#694208" stroke-width="1.1"/>
+                    <line x1="15" y1="206" x2="45" y2="206" stroke="#694208" stroke-width="1.2" opacity="0.75"/>
+                    <line x1="12" y1="222" x2="48" y2="222" stroke="#694208" stroke-width="1.4" opacity="0.85"/>
+                    <circle cx="30" cy="233" r="4.5" fill="#7c5310"/>
+                    <path d="M26.5 237 L33.5 237 L36 249 L24 249 Z" fill="#a63d1e"/>
+                </svg>
+            </div>
+
+            <!-- Right Outer Long Bell -->
+            <div class="hanging-bell absolute top-0 right-[1%] sm:right-[4.5%] md:right-[6.5%] w-5 sm:w-10 md:w-14 max-h-[24vh] sm:max-h-[42vh]" style="animation-duration: 5.0s; animation-delay: -0.9s;">
+                <svg viewBox="0 0 60 330" class="w-full h-auto overflow-visible drop-shadow-md">
+                    <defs>
+                        <linearGradient id="bell-gold-6" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7c5310"/>
+                            <stop offset="30%" stop-color="#e8be4a"/>
+                            <stop offset="55%" stop-color="#fff0a6"/>
+                            <stop offset="80%" stop-color="#c28e23"/>
+                            <stop offset="100%" stop-color="#694208"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="30" y1="0" x2="30" y2="265" stroke="#9e711d" stroke-width="2"/>
+                    <circle cx="30" cy="46" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="57" r="3.2" fill="#d4af37"/>
+                    <circle cx="30" cy="112" r="5.5" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="124" r="3.2" fill="#d4af37"/>
+                    <circle cx="30" cy="180" r="5" fill="#e67e17" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="236" r="6" fill="#f39c12" stroke="#9e4708" stroke-width="0.8"/>
+                    <circle cx="30" cy="248" r="3.5" fill="#2e5a36"/>
+                    <circle cx="30" cy="258" r="4.8" fill="none" stroke="#7c5310" stroke-width="2.2"/>
+                    <path d="M30 262 C20 262 16 273 14 289 C12 299 7 304 7 309 L53 309 C53 304 48 299 46 289 C44 273 40 262 30 262 Z" fill="url(#bell-gold-6)" stroke="#694208" stroke-width="1.1"/>
+                    <line x1="15" y1="286" x2="45" y2="286" stroke="#694208" stroke-width="1.2" opacity="0.75"/>
+                    <line x1="12" y1="302" x2="48" y2="302" stroke="#694208" stroke-width="1.4" opacity="0.85"/>
+                    <circle cx="30" cy="313" r="4.5" fill="#7c5310"/>
+                    <path d="M26.5 317 L33.5 317 L36 330 L24 330 Z" fill="#a63d1e"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Centered Envelope & Typography Unit -->
+        <div class="envelope-unit relative z-20 flex flex-col items-center max-w-md w-full px-2">
+            <!-- Top Editorial Header -->
+            <div class="text-center mb-4 sm:mb-7 flex flex-col items-center">
+                <!-- Sacred Heritage Lotus Motif above Open Invitation -->
+                <div class="mb-2 sm:mb-3 flex flex-col items-center" aria-hidden="true">
+                    <svg viewBox="0 0 120 74" class="w-16 h-10 sm:w-20 sm:h-12 overflow-visible drop-shadow-xs">
+                        <defs>
+                            <linearGradient id="gate-lotus-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#e8c35a"/>
+                                <stop offset="50%" stop-color="#c48a28"/>
+                                <stop offset="100%" stop-color="#8d4930"/>
+                            </linearGradient>
+                            <linearGradient id="gate-lotus-petal" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#d96b43"/>
+                                <stop offset="55%" stop-color="#a63d1e"/>
+                                <stop offset="100%" stop-color="#6b0f1a"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Subtle Sacred Aura Dot & Flanking Flourishes -->
+                        <circle cx="60" cy="7" r="2.2" fill="#d4af37"/>
+                        <path d="M14 58 Q36 53 46 58" fill="none" stroke="url(#gate-lotus-gold)" stroke-width="1.2" stroke-linecap="round"/>
+                        <path d="M106 58 Q84 53 74 58" fill="none" stroke="url(#gate-lotus-gold)" stroke-width="1.2" stroke-linecap="round"/>
+
+                        <!-- Outer Lower Spreading Petals -->
+                        <path d="M51 53 C34 51 23 42 22 33 C32 35 43 43 51 53 Z" fill="url(#gate-lotus-petal)" stroke="#f6ede0" stroke-width="0.9"/>
+                        <path d="M69 53 C86 51 97 42 98 33 C88 35 77 43 69 53 Z" fill="url(#gate-lotus-petal)" stroke="#f6ede0" stroke-width="0.9"/>
+
+                        <!-- Middle Side Petals -->
+                        <path d="M54 51 C41 42 36 29 39 20 C47 26 52 38 54 51 Z" fill="url(#gate-lotus-petal)" stroke="#f6ede0" stroke-width="0.9"/>
+                        <path d="M66 51 C79 42 84 29 81 20 C73 26 68 38 66 51 Z" fill="url(#gate-lotus-petal)" stroke="#f6ede0" stroke-width="0.9"/>
+
+                        <!-- Center Crown Petal -->
+                        <path d="M60 13 C68 25 69 39 60 52 C51 39 52 25 60 13 Z" fill="url(#gate-lotus-petal)" stroke="#f6ede0" stroke-width="1"/>
+                        <path d="M60 19 C63 27 63.5 36 60 46" fill="none" stroke="#f3d266" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+
+                        <!-- Golden Lotus Base Pedestal -->
+                        <path d="M40 56 Q60 63 80 56 Q70 65 60 65 Q50 65 40 56 Z" fill="url(#gate-lotus-gold)"/>
+                    </svg>
+                </div>
+
+                <h1 class="font-serif text-2xl sm:text-[42px] font-normal tracking-wide text-[#9a4626] leading-tight">
+                    Open Invitation
+                </h1>
+                <p class="font-serif italic text-xs sm:text-base text-[#6f5744] mt-0.5 sm:mt-1 tracking-wide">
+                    A wedding story begins
+                </p>
+                <p id="gate-couple-names" class="font-sans text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] sm:tracking-[0.26em] text-[#8d4930] mt-2 sm:mt-2.5">
+                    SUMANA &amp; KUNAL
+                </p>
+            </div>
+
+            <!-- Photorealistic Textured Cream Envelope with Crimson Lining & 5-Petal Terracotta Wax Seal -->
+            <div class="envelope-body-3d relative z-10 w-full max-w-[285px] sm:max-w-[375px] aspect-[1.46/1] rounded-[6px] border border-[#d6c2a5]">
+                <!-- Subtle Cotton Grain inside Envelope -->
+                <div class="pointer-events-none absolute inset-0 rounded-[6px] opacity-30 mix-blend-multiply" style="background-image: radial-gradient(rgba(120,85,50,0.12) 1px, transparent 0); background-size: 6px 6px;"></div>
+
+                <!-- Base Envelope Pocket & Crimson Velvet Inner Lining SVG -->
+                <svg viewBox="0 0 380 260" class="w-full h-full block rounded-[6px] overflow-hidden">
+                    <defs>
+                        <linearGradient id="crimson-lining-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#5c1015"/>
+                            <stop offset="50%" stop-color="#7c191f"/>
+                            <stop offset="100%" stop-color="#4e0c11"/>
+                        </linearGradient>
+                        <linearGradient id="pocket-paper-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#f7ecdb"/>
+                            <stop offset="100%" stop-color="#e8d6ba"/>
+                        </linearGradient>
+                        <filter id="flap-ambient-shadow" x="-10%" y="-10%" width="120%" height="130%">
+                            <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#3a1f0d" flood-opacity="0.28"/>
+                        </filter>
+                    </defs>
+
+                    <!-- Deep Crimson Silk Inner Lining -->
+                    <polygon points="6,4 374,4 190,148" fill="url(#crimson-lining-grad)"/>
+
+                    <!-- Left & Right Folded Envelope Flaps -->
+                    <polygon points="0,4 190,142 0,260" fill="#efe0c9" stroke="#d5c0a1" stroke-width="0.8"/>
+                    <polygon points="380,4 190,142 380,260" fill="#ead8be" stroke="#d5c0a1" stroke-width="0.8"/>
+
+                    <!-- Bottom Envelope Pocket with Soft Crease Shadow -->
+                    <polygon points="0,260 190,130 380,260" fill="url(#pocket-paper-grad)" stroke="#cdb696" stroke-width="1" filter="url(#flap-ambient-shadow)"/>
+                </svg>
+
+                <!-- Hinged Top Triangular Envelope Flap -->
+                <div class="envelope-top-flap absolute inset-x-0 top-0 h-[58%] z-10 pointer-events-none">
+                    <svg viewBox="0 0 380 152" class="w-full h-full overflow-visible">
+                        <defs>
+                            <linearGradient id="top-flap-paper" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#fcf6ec"/>
+                                <stop offset="65%" stop-color="#f3e5cf"/>
+                                <stop offset="100%" stop-color="#e6d3b6"/>
+                            </linearGradient>
+                            <filter id="top-flap-drop" x="-10%" y="-10%" width="120%" height="135%">
+                                <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#3d210f" flood-opacity="0.32"/>
+                            </filter>
+                        </defs>
+                        <path d="M 4 2 L 376 2 L 195 143 Q 190 147 185 143 Z"
+                              fill="url(#top-flap-paper)"
+                              stroke="#cfb899"
+                              stroke-width="1"
+                              filter="url(#top-flap-drop)"/>
+                    </svg>
+                </div>
+
+                <!-- 5-Petal Lotus Terracotta Wax Seal at Flap Apex -->
+                <button type="button"
+                        aria-label="Tap wax seal to open invitation"
+                        class="wax-seal-btn absolute left-1/2 top-[54%] -translate-x-1/2 -translate-y-1/2 z-20 w-[68px] h-[68px] sm:w-[76px] sm:h-[76px] rounded-full focus:outline-none cursor-pointer">
+                    <svg viewBox="0 0 100 100" class="w-full h-full overflow-visible">
+                        <defs>
+                            <radialGradient id="terracotta-wax-grad" cx="35%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#d1623c"/>
+                                <stop offset="45%" stop-color="#a63d1e"/>
+                                <stop offset="82%" stop-color="#7c2710"/>
+                                <stop offset="100%" stop-color="#581807"/>
+                            </radialGradient>
+                            <linearGradient id="emboss-terracotta-relief" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#e07a54"/>
+                                <stop offset="50%" stop-color="#b84826"/>
+                                <stop offset="100%" stop-color="#6b200c"/>
+                            </linearGradient>
+                            <filter id="wax-drop-shadow" x="-20%" y="-20%" width="140%" height="145%">
+                                <feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#2e1307" flood-opacity="0.5"/>
+                            </filter>
+                        </defs>
+
+                        <!-- Organic Hand-Poured Molten Wax Rim -->
+                        <path d="M50,4 C59,3 65,9 72,11 C79,14 87,19 90,27 C93,34 96,42 95,50 C96,58 92,66 89,73 C85,80 79,86 72,90 C65,93 57,96 50,95 C42,96 35,93 28,90 C21,86 15,80 11,73 C7,66 4,58 5,50 C4,42 7,34 11,27 C15,19 21,14 28,11 C35,8 42,3 50,4 Z"
+                              fill="url(#terracotta-wax-grad)"
+                              filter="url(#wax-drop-shadow)"/>
+
+                        <!-- Specular Top-Left Molten Wax Sheen -->
+                        <path d="M22,25 C33,12 52,9 69,15" fill="none" stroke="#ee9372" stroke-width="2.4" stroke-linecap="round" opacity="0.6"/>
+
+                        <!-- Recessed Stamp Well & Beaded Mandala Ring -->
+                        <circle cx="50" cy="50" r="32" fill="#892e14" stroke="#cb633f" stroke-width="1.4"/>
+                        <circle cx="50" cy="50" r="28.5" fill="none" stroke="#5b1b09" stroke-width="1.1" opacity="0.75"/>
+                        <circle cx="50" cy="50" r="25.5" fill="none" stroke="#d9734e" stroke-width="1.2" stroke-dasharray="1.5 3.2" opacity="0.85"/>
+
+                        <!-- 3D Embossed Sacred Lotus Crest in Matching Terracotta Relief -->
+                        <g fill="url(#emboss-terracotta-relief)" stroke="#5b1b09" stroke-width="0.6">
+                            <!-- Center Crown Petal -->
+                            <path d="M50,27 C54.5,35 55.5,44 50,53 C44.5,44 45.5,35 50,27 Z"/>
+                            <!-- Inner Side Petals -->
+                            <path d="M47,52 C40,45 36,37 38,31 C43,35 46.5,43 47,52 Z"/>
+                            <path d="M53,52 C60,45 64,37 62,31 C57,35 53.5,43 53,52 Z"/>
+                            <!-- Outer Spreading Petals -->
+                            <path d="M45,54 C35,51 29,45 29,39 C35,41 41,47 45,54 Z"/>
+                            <path d="M55,54 C65,51 71,45 71,39 C65,41 59,47 55,54 Z"/>
+                            <!-- Sacred Lotus Base Pedestal -->
+                            <path d="M36,57 Q50,62 64,57 Q57,64 50,64 Q43,64 36,57 Z"/>
+                        </g>
+                        <!-- Subtle Top Rim Highlight on Embossed Lotus -->
+                        <path d="M50,28 C53,34 54,41 50,49" fill="none" stroke="#f09a7a" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Subtle Bottom Tap Prompt -->
+            <p class="mt-5 sm:mt-7 font-serif italic text-xs sm:text-sm text-[#7a614d] tracking-wide text-center">
+                Tap the wax seal to open invitation
+            </p>
+        </div>
+
+        <!-- Bottom-Right Konark Sun Temple & Chakra Heritage Watermark (Opening Page Only) -->
+        <div class="pointer-events-none absolute bottom-0 right-0 z-10 w-[165px] sm:w-[290px] md:w-[390px] opacity-[0.22] sm:opacity-[0.26] select-none overflow-hidden" aria-hidden="true">
+            <svg viewBox="0 0 420 310" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto block">
+                <defs>
+                    <linearGradient id="konark-gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#c99e2e"/>
+                        <stop offset="55%" stop-color="#9a5c18"/>
+                        <stop offset="100%" stop-color="#6b0f1a"/>
+                    </linearGradient>
+                    <radialGradient id="konark-sun-aura" cx="68%" cy="62%" r="55%">
+                        <stop offset="0%" stop-color="#e8c35a" stop-opacity="0.45"/>
+                        <stop offset="100%" stop-color="#f6ede0" stop-opacity="0"/>
+                    </radialGradient>
+                </defs>
+
+                <!-- Soft Golden Solar Halo Behind Temple -->
+                <circle cx="285" cy="185" r="145" fill="url(#konark-sun-aura)"/>
+
+                <!-- Iconic Konark Sun Wheel (24-Spoke Chakra) Partially Rising Behind Jagamohana -->
+                <g transform="translate(155, 195)" stroke="url(#konark-gold-grad)">
+                    <circle cx="0" cy="0" r="88" stroke-width="3.2"/>
+                    <circle cx="0" cy="0" r="78" stroke-width="1.4" stroke-dasharray="3 3"/>
+                    <circle cx="0" cy="0" r="24" stroke-width="2.5" fill="#f6ede0"/>
+                    <circle cx="0" cy="0" r="10" fill="#a63d1e"/>
+                    <!-- 16 Major & Minor Medallion Spokes -->
+                    <g stroke-width="1.6">
+                        <line x1="0" y1="-88" x2="0" y2="88"/>
+                        <line x1="-88" y1="0" x2="88" y2="0"/>
+                        <line x1="-62.2" y1="-62.2" x2="62.2" y2="62.2"/>
+                        <line x1="-62.2" y1="62.2" x2="62.2" y2="-62.2"/>
+                        <line x1="-33.7" y1="-81.3" x2="33.7" y2="81.3"/>
+                        <line x1="-81.3" y1="-33.7" x2="81.3" y2="33.7"/>
+                        <line x1="-81.3" y1="33.7" x2="81.3" y2="-33.7"/>
+                        <line x1="-33.7" y1="81.3" x2="33.7" y2="-81.3"/>
+                    </g>
+                </g>
+
+                <!-- Kalinga Rekha Deula & Pidha Deula (Konark Sun Temple Architecture) -->
+                <g fill="#f6ede0" stroke="url(#konark-gold-grad)" stroke-linejoin="round">
+                    <!-- Sacred Kalasa & Amlaka Finial at Spire Summit -->
+                    <path d="M312 18 L312 30" stroke-width="2.2" stroke-linecap="round"/>
+                    <ellipse cx="312" cy="34" rx="11" ry="4.5" stroke-width="1.8"/>
+                    <path d="M294 42 Q312 36 330 42 L326 48 L298 48 Z" stroke-width="1.6"/>
+
+                    <!-- Tiered Pidha Roofs of Jagamohana (Audience Hall) -->
+                    <path d="M266 58 L358 58 L368 69 L256 69 Z" stroke-width="1.7"/>
+                    <path d="M250 72 L374 72 L384 84 L240 84 Z" stroke-width="1.7"/>
+                    <path d="M234 87 L390 87 L400 100 L224 100 Z" stroke-width="1.7"/>
+                    <path d="M218 103 L406 103 L416 117 L208 117 Z" stroke-width="1.8"/>
+
+                    <!-- Ornate Horizontal Kalinga Stone Mouldings -->
+                    <line x1="262" y1="63" x2="362" y2="63" stroke-width="1" stroke-dasharray="4 3"/>
+                    <line x1="246" y1="78" x2="378" y2="78" stroke-width="1" stroke-dasharray="4 3"/>
+                    <line x1="230" y1="93" x2="394" y2="93" stroke-width="1" stroke-dasharray="4 3"/>
+                    <line x1="214" y1="110" x2="410" y2="110" stroke-width="1" stroke-dasharray="4 3"/>
+
+                    <!-- Temple Sanctum Walls & Carved Niches -->
+                    <rect x="222" y="117" width="180" height="118" stroke-width="2"/>
+                    <!-- Central Kalinga Torana Entrance Arch -->
+                    <path d="M286 235 L286 168 Q312 142 338 168 L338 235 Z" stroke-width="1.8" fill="#efe1ca"/>
+                    <path d="M296 235 L296 176 Q312 156 328 176 L328 235 Z" stroke-width="1.3"/>
+
+                    <!-- Flanking Sculpted Temple Pillars -->
+                    <rect x="242" y="135" width="24" height="100" stroke-width="1.4"/>
+                    <rect x="358" y="135" width="24" height="100" stroke-width="1.4"/>
+                    <line x1="242" y1="168" x2="266" y2="168" stroke-width="1.2"/>
+                    <line x1="242" y1="202" x2="266" y2="202" stroke-width="1.2"/>
+                    <line x1="358" y1="168" x2="382" y2="168" stroke-width="1.2"/>
+                    <line x1="358" y1="202" x2="382" y2="202" stroke-width="1.2"/>
+
+                    <!-- Stepped Chariot Plinth (Upana & Pitha) -->
+                    <rect x="195" y="235" width="225" height="22" stroke-width="2"/>
+                    <rect x="175" y="257" width="245" height="24" stroke-width="2"/>
+                    <rect x="155" y="281" width="265" height="29" stroke-width="2.2"/>
+                </g>
+
+                <!-- Foreground Chariot Wheel Detail on Plinth -->
+                <g transform="translate(245, 266)" stroke="#a63d1e" fill="#f6ede0">
+                    <circle cx="0" cy="0" r="34" stroke-width="2.6"/>
+                    <circle cx="0" cy="0" r="27" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+                    <circle cx="0" cy="0" r="9" stroke-width="2"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#a63d1e"/>
+                    <line x1="0" y1="-34" x2="0" y2="34" stroke-width="1.4"/>
+                    <line x1="-34" y1="0" x2="34" y2="0" stroke-width="1.4"/>
+                    <line x1="-24" y1="-24" x2="24" y2="24" stroke-width="1.4"/>
+                    <line x1="-24" y1="24" x2="24" y2="-24" stroke-width="1.4"/>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Floating Lotus Petals Container -->
+    <div id="petals-container" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         1. STICKY EDITORIAL HEADER
+         ========================================================= -->
+    <header class="sticky top-0 z-30 bg-parchment/90 backdrop-blur-md border-b border-turmeric/30">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+            <!-- Left Monogram Badge & Couple Title -->
+            <a href="#invitation" class="flex items-center gap-2 sm:gap-3 group min-w-0">
+                <span id="nav-monogram-badge" class="w-8 h-8 sm:w-10 sm:h-10 shrink-0 rounded-full bg-maroon text-turmericLight font-serif font-bold text-xs sm:text-sm flex items-center justify-center border border-turmeric shadow-xs group-hover:scale-105 transition-transform">
+                    S&amp;K
+                </span>
+                <span id="nav-couple-title" class="font-serif text-base sm:text-xl font-semibold text-maroon tracking-wide truncate">
+                    Sumana &amp; Kunal
+                </span>
+            </a>
+
+            <!-- Center Uppercase Navigation Links -->
+            <nav class="hidden md:flex items-center gap-7 font-sans text-[11px] font-medium uppercase tracking-[0.2em] text-ink/75">
+                <a href="#couple" class="hover:text-maroon transition-colors">Our Story</a>
+                <a href="#gallery" class="hover:text-maroon transition-colors">Gallery</a>
+                <a href="#ceremonies" class="hover:text-maroon transition-colors">Ceremonies</a>
+                <a href="#rsvp" class="hover:text-maroon transition-colors">RSVP</a>
+                <a href="#venue" class="hover:text-maroon transition-colors">Venue</a>
+            </nav>
+
+            <!-- Right Action Controls -->
+            <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+                <button type="button" onclick="openEnvelopeGate()" title="View Sealed Envelope"
+                        class="w-9 h-9 rounded-full border border-turmeric/60 bg-parchmentDark/60 hover:bg-maroon hover:text-parchment text-maroon flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-regular fa-envelope text-xs"></i>
+                </button>
+                <button type="button" onclick="togglePetals()" title="Toggle Floating Petals"
+                        class="w-9 h-9 rounded-full border border-turmeric/60 bg-parchmentDark/60 hover:bg-maroon hover:text-parchment text-maroon flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-spa text-xs"></i>
+                </button>
+                <button type="button" onclick="copyShareLink()"
+                        class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-turmeric/70 bg-parchmentDark/70 hover:bg-parchmentDark text-maroon font-sans text-xs font-medium transition-colors cursor-pointer">
+                    <i class="fa-solid fa-share-nodes text-[11px] text-vermilion"></i>
+                    <span>Share</span>
+                </button>
+                <a href="#rsvp"
+                   class="inline-flex items-center px-3.5 sm:px-5 py-2 rounded-full bg-maroon hover:bg-vermilion text-parchment font-sans text-xs font-semibold tracking-wider uppercase shadow-sm transition-colors">
+                    RSVP
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Quick-Jump Strip (Visible below md breakpoint) -->
+        <nav class="md:hidden flex items-center justify-around px-2 py-2 border-t border-turmeric/25 bg-parchmentDark/45 font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-maroon/85 overflow-x-auto">
+            <a href="#couple" class="px-2 py-1 hover:text-vermilion whitespace-nowrap">Story</a>
+            <a href="#gallery" class="px-2 py-1 hover:text-vermilion whitespace-nowrap">Gallery</a>
+            <a href="#ceremonies" class="px-2 py-1 hover:text-vermilion whitespace-nowrap">Rituals</a>
+            <a href="#venue" class="px-2 py-1 hover:text-vermilion whitespace-nowrap">Venue</a>
+            <button type="button" onclick="copyShareLink()" class="px-2 py-1 hover:text-vermilion whitespace-nowrap uppercase">Share</button>
+        </nav>
+    </header>
+
+    <!-- =========================================================
+         2. HERO INVITATION ARCH SECTION
+         ========================================================= -->
+    <section id="invitation" class="relative py-12 sm:py-20 px-4 overflow-hidden">
+        <!-- Subtle Concentric Sacred Mandala Watermark -->
+        <div class="pointer-events-none absolute inset-0 flex items-center justify-center opacity-25" aria-hidden="true">
+            <svg width="680" height="680" viewBox="0 0 680 680" fill="none">
+                <circle cx="340" cy="340" r="310" stroke="#d4af37" stroke-width="1"/>
+                <circle cx="340" cy="340" r="275" stroke="#d4af37" stroke-width="0.8" stroke-dasharray="6 6"/>
+                <circle cx="340" cy="340" r="235" stroke="#b22222" stroke-width="0.6" opacity="0.45"/>
+            </svg>
+        </div>
+
+        <div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center text-center">
+            <!-- Sacred Crest / Deity Emblem Uploader (Replaces Default Mangala Kalasa SVG) -->
+            <div class="mb-6 flex flex-col items-center">
+                <!-- Empty State: Upload Crest Image Button -->
+                <label id="crest-upload-trigger"
+                       title="Upload Sacred Crest or Deity Emblem (e.g., Lord Jagannath, Ganesh, or Family Crest)"
+                       class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-dashed border-turmeric/80 bg-white/75 hover:bg-parchmentDark/80 text-maroon font-sans text-[11px] font-semibold uppercase tracking-wider shadow-xs transition-all cursor-pointer mb-2.5">
+                    <i class="fa-solid fa-cloud-arrow-up text-vermilion text-xs"></i>
+                    <span>Upload Sacred Crest Image</span>
+                    <input id="input-crest-photo-hero" type="file" accept="image/*" class="hidden" onchange="updateCrestPhoto(event)">
+                </label>
+
+                <!-- Uploaded State: Circular Gold-Framed Crest Preview + Change/Remove Controls -->
+                <div id="crest-preview-wrapper" class="hidden flex-col items-center mb-2.5">
+                    <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full p-1 border-2 border-turmeric bg-white/90 shadow-md overflow-hidden">
+                        <img id="display-crest-photo" src="" alt="Sacred Wedding Crest" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <div class="flex items-center gap-2 mt-1.5 font-sans text-[10px] font-semibold">
+                        <label class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-parchmentDark border border-turmeric/70 text-maroon hover:bg-maroon hover:text-parchment transition-colors cursor-pointer">
+                            <i class="fa-solid fa-camera text-[9px]"></i>
+                            <span>Change</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="updateCrestPhoto(event)">
+                        </label>
+                        <button type="button" onclick="removeCrestPhoto()"
+                                class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-vermilion/10 border border-vermilion/30 text-vermilion hover:bg-vermilion hover:text-parchment transition-colors cursor-pointer">
+                            <i class="fa-solid fa-trash-can text-[9px]"></i>
+                            <span>Remove</span>
+                        </button>
+                    </div>
+                </div>
+
+                <p class="font-odia text-lg sm:text-xl font-bold text-maroon tracking-wide">
+                    ଜୟ ଜଗନ୍ନାଥ || ଶୁଭ ବିବାହ ||
+                </p>
+                <p class="font-sans text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.24em] text-[#a37d1c] mt-1">
+                    WITH THE DIVINE BLESSINGS OF LORD SHRI JAGANNATH &amp; OUR REVERED ELDERS
+                </p>
+            </div>
+
+            <!-- Double-Hairline Gold Arch Card -->
+            <div class="kalinga-arch w-full px-5 sm:px-14 pt-12 sm:pt-20 pb-8 sm:pb-12">
+                <p class="font-serif italic text-sm sm:text-lg text-ink/75 max-w-md mx-auto leading-relaxed">
+                    Together with their families, joyfully invite you to celebrate the wedding union of
+                </p>
+
+                <!-- Bride Name & Parents -->
+                <div class="mt-5 sm:mt-8">
+                    <h1 id="display-bride-name" class="font-serif text-3xl sm:text-6xl font-bold text-maroon tracking-tight">
+                        Sumana (Lira)
+                    </h1>
+                    <p id="hero-bride-parents" class="font-serif italic text-xs sm:text-sm text-ink/65 mt-1.5 px-2">
+                        Elder daughter of Smt. Subhashree Kamila &amp; Shri Sanjay Kumar Rana
+                    </p>
+                </div>
+
+                <!-- Ornamental Gold Ampersand -->
+                <div class="my-3 sm:my-5 flex items-center justify-center gap-4">
+                    <span class="h-px w-10 sm:w-16 bg-gradient-to-r from-transparent to-turmeric/70"></span>
+                    <span class="font-serif italic text-2xl sm:text-4xl text-turmeric font-semibold">&amp;</span>
+                    <span class="h-px w-10 sm:w-16 bg-gradient-to-l from-transparent to-turmeric/70"></span>
+                </div>
+
+                <!-- Groom Name & Parents -->
+                <div>
+                    <h2 id="display-groom-name" class="font-serif text-3xl sm:text-6xl font-bold text-maroon tracking-tight">
+                        Kunal
+                    </h2>
+                    <p id="hero-groom-parents" class="font-serif italic text-xs sm:text-sm text-ink/65 mt-1.5 px-2">
+                        Only son of Smt. Pinkina Roy &amp; Shri Dylan Roy
+                    </p>
+                </div>
+
+                <!-- Divider + Two-Column Date & Venue Row -->
+                <div class="mt-6 sm:mt-10 pt-5 sm:pt-6 border-t border-turmeric/35">
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 text-xs">
+                        <div class="flex items-center gap-2 text-maroon font-sans font-semibold tracking-wider uppercase">
+                            <i class="fa-regular fa-calendar text-turmeric text-sm"></i>
+                            <span id="display-wedding-date-text">JANUARY 23 – 24, 2027</span>
+                        </div>
+                        <span class="hidden sm:inline text-turmeric text-xs">✦</span>
+                        <div class="flex items-center justify-center gap-2 text-ink/80 font-sans font-medium tracking-wider uppercase text-[10px] sm:text-[11px] text-center">
+                            <i class="fa-solid fa-location-dot text-turmeric text-sm shrink-0"></i>
+                            <span id="display-wedding-city">NOCCI RESIDENCY, KURUDA, BALASORE, ODISHA</span>
+                        </div>
+                    </div>
+
+                    <!-- Wedding Hashtag Pill -->
+                    <div class="mt-5 sm:mt-6">
+                        <span id="display-wedding-hashtag" class="inline-block px-5 py-1.5 rounded-full bg-vermilion/8 border border-vermilion/20 font-serif italic text-sm text-maroon">
+                            #SumanaWedsKunal
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Countdown Ribbon Below Arch -->
+            <div class="mt-8 grid grid-cols-4 gap-2.5 sm:gap-4 w-full max-w-md">
+                <div class="bg-white/80 border border-turmeric/50 rounded-2xl py-3 px-2 shadow-xs">
+                    <span id="cd-days" class="block font-serif text-2xl sm:text-3xl font-bold text-maroon">00</span>
+                    <span class="font-sans text-[9px] uppercase tracking-widest text-ink/60">Days</span>
+                </div>
+                <div class="bg-white/80 border border-turmeric/50 rounded-2xl py-3 px-2 shadow-xs">
+                    <span id="cd-hours" class="block font-serif text-2xl sm:text-3xl font-bold text-maroon">00</span>
+                    <span class="font-sans text-[9px] uppercase tracking-widest text-ink/60">Hours</span>
+                </div>
+                <div class="bg-white/80 border border-turmeric/50 rounded-2xl py-3 px-2 shadow-xs">
+                    <span id="cd-minutes" class="block font-serif text-2xl sm:text-3xl font-bold text-maroon">00</span>
+                    <span class="font-sans text-[9px] uppercase tracking-widest text-ink/60">Mins</span>
+                </div>
+                <div class="bg-white/80 border border-turmeric/50 rounded-2xl py-3 px-2 shadow-xs">
+                    <span id="cd-seconds" class="block font-serif text-2xl sm:text-3xl font-bold text-maroon">00</span>
+                    <span class="font-sans text-[9px] uppercase tracking-widest text-ink/60">Secs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="ikat-divider"></div>
+
+    <!-- =========================================================
+         3. COUPLE & ANCESTRAL LINEAGE SECTION
+         ========================================================= -->
+    <section id="couple" class="py-16 sm:py-24 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12 reveal">
+                <p class="font-odia text-vermilion font-semibold text-sm sm:text-base">|| ବର ଓ କନ୍ୟା ପରିଚୟ ||</p>
+                <h3 class="font-decorative text-2xl sm:text-4xl font-bold text-maroon mt-1">The Couple &amp; Lineage</h3>
+                <p class="font-serif italic text-base sm:text-lg text-ink/75 mt-2">Two souls united in sacred Odia tradition</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
+                <!-- Bride Card -->
+                <div class="pattachitra-frame bg-parchment rounded-3xl p-6 sm:p-8 text-center reveal">
+                    <div class="relative w-36 h-36 sm:w-44 sm:h-44 mx-auto rounded-full p-1.5 border-2 border-turmeric shadow-md bg-parchmentDark overflow-hidden">
+                        <!-- Empty Upload State -->
+                        <label id="bride-upload-placeholder"
+                               title="Upload Bride Photo"
+                               class="w-full h-full rounded-full border border-dashed border-turmeric/80 bg-parchment/90 hover:bg-parchmentDark flex flex-col items-center justify-center gap-1.5 text-maroon transition-colors cursor-pointer p-3">
+                            <span class="w-9 h-9 rounded-full bg-vermilion/10 text-vermilion flex items-center justify-center">
+                                <i class="fa-solid fa-camera text-sm"></i>
+                            </span>
+                            <span class="font-sans text-[10px] font-semibold uppercase tracking-wider leading-tight">Upload Bride Photo</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="updatePortraitPhoto(event, 'bride')">
+                        </label>
+                        <!-- Uploaded Photo Preview -->
+                        <img id="display-bride-photo"
+                             src=""
+                             alt="Bride Portrait"
+                             class="hidden w-full h-full object-cover object-top rounded-full">
+                    </div>
+                    <!-- Change / Remove Portrait Actions (Shown after upload) -->
+                    <div id="bride-photo-actions" class="hidden items-center justify-center gap-2 mt-2.5 font-sans text-[10px] font-semibold">
+                        <label class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-parchmentDark border border-turmeric/70 text-maroon hover:bg-maroon hover:text-parchment transition-colors cursor-pointer">
+                            <i class="fa-solid fa-camera text-[9px]"></i>
+                            <span>Change</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="updatePortraitPhoto(event, 'bride')">
+                        </label>
+                        <button type="button" onclick="removePortraitPhoto('bride')"
+                                class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-vermilion/10 border border-vermilion/30 text-vermilion hover:bg-vermilion hover:text-parchment transition-colors cursor-pointer">
+                            <i class="fa-solid fa-trash-can text-[9px]"></i>
+                            <span>Remove</span>
+                        </button>
+                    </div>
+                    <span class="inline-block mt-4 px-3.5 py-1 rounded-full bg-vermilion/10 text-vermilion font-sans text-[10px] font-semibold uppercase tracking-widest">
+                        The Bride • କନ୍ୟା
+                    </span>
+                    <h4 id="card-bride-name" class="font-serif text-2xl sm:text-3xl font-bold text-maroon mt-2">
+                        Sumana Rana (Lira)
+                    </h4>
+                    <p id="display-bride-bio" class="font-serif text-base text-ink/80 mt-2 leading-relaxed">
+                        Elder daughter of Smt. Subhashree Kamila &amp; Shri Sanjay Kumar Rana, celebrating love and cherished Odia traditions.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-turmeric/40 text-xs sm:text-sm font-serif">
+                        <p id="display-bride-parents" class="font-semibold text-maroon">Smt. Subhashree Kamila &amp; Shri Sanjay Kumar Rana</p>
+                        <p id="display-bride-lineage" class="italic text-ink/70 mt-1">Granddaughter of Late Ratan Kumar Rana &amp; Smt. Kamala Rana • Gopalgaon, Balasore, Odisha</p>
+                    </div>
+                </div>
+
+                <!-- Groom Card -->
+                <div class="pattachitra-frame bg-parchment rounded-3xl p-6 sm:p-8 text-center reveal">
+                    <div class="relative w-36 h-36 sm:w-44 sm:h-44 mx-auto rounded-full p-1.5 border-2 border-turmeric shadow-md bg-parchmentDark overflow-hidden">
+                        <!-- Empty Upload State -->
+                        <label id="groom-upload-placeholder"
+                               title="Upload Groom Photo"
+                               class="w-full h-full rounded-full border border-dashed border-turmeric/80 bg-parchment/90 hover:bg-parchmentDark flex flex-col items-center justify-center gap-1.5 text-maroon transition-colors cursor-pointer p-3">
+                            <span class="w-9 h-9 rounded-full bg-leafGreen/10 text-leafGreen flex items-center justify-center">
+                                <i class="fa-solid fa-camera text-sm"></i>
+                            </span>
+                            <span class="font-sans text-[10px] font-semibold uppercase tracking-wider leading-tight">Upload Groom Photo</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="updatePortraitPhoto(event, 'groom')">
+                        </label>
+                        <!-- Uploaded Photo Preview -->
+                        <img id="display-groom-photo"
+                             src=""
+                             alt="Groom Portrait"
+                             class="hidden w-full h-full object-cover object-top rounded-full">
+                    </div>
+                    <!-- Change / Remove Portrait Actions (Shown after upload) -->
+                    <div id="groom-photo-actions" class="hidden items-center justify-center gap-2 mt-2.5 font-sans text-[10px] font-semibold">
+                        <label class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-parchmentDark border border-turmeric/70 text-maroon hover:bg-maroon hover:text-parchment transition-colors cursor-pointer">
+                            <i class="fa-solid fa-camera text-[9px]"></i>
+                            <span>Change</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="updatePortraitPhoto(event, 'groom')">
+                        </label>
+                        <button type="button" onclick="removePortraitPhoto('groom')"
+                                class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-vermilion/10 border border-vermilion/30 text-vermilion hover:bg-vermilion hover:text-parchment transition-colors cursor-pointer">
+                            <i class="fa-solid fa-trash-can text-[9px]"></i>
+                            <span>Remove</span>
+                        </button>
+                    </div>
+                    <span class="inline-block mt-4 px-3.5 py-1 rounded-full bg-leafGreen/10 text-leafGreen font-sans text-[10px] font-semibold uppercase tracking-widest">
+                        The Groom • ବର
+                    </span>
+                    <h4 id="card-groom-name" class="font-serif text-2xl sm:text-3xl font-bold text-maroon mt-2">
+                        Kunal Roy
+                    </h4>
+                    <p id="display-groom-bio" class="font-serif text-base text-ink/80 mt-2 leading-relaxed">
+                        Only son of Smt. Pinkina Roy &amp; Shri Dylan Roy, uniting two families with warmth, devotion, and joy.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-turmeric/40 text-xs sm:text-sm font-serif">
+                        <p id="display-groom-parents" class="font-semibold text-maroon">Smt. Pinkina Roy &amp; Shri Dylan Roy</p>
+                        <p id="display-groom-lineage" class="italic text-ink/70 mt-1">Of Kalinga Nagar, Bhubaneswar, Odisha</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         4. SACRED MOMENTS & MEMORIES 3D COVERFLOW SLIDER
+         ========================================================= -->
+    <section id="gallery" class="py-16 sm:py-24 px-4 bg-parchmentDark/40 border-y border-turmeric/30">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 reveal">
+                <p class="font-odia text-vermilion font-semibold text-sm sm:text-base">|| ମଧୁର ସ୍ମୃତି ଓ ମୁହୂର୍ତ୍ତ ||</p>
+                <h3 class="font-decorative text-2xl sm:text-4xl font-bold text-maroon mt-1">Sacred Moments &amp; Memories</h3>
+            </div>
+
+            <!-- 3D Coverflow Stage Card -->
+            <div id="memory-slider-wrapper"
+                 tabindex="0"
+                 onmouseenter="pauseSliderOnHover(true)"
+                 onmouseleave="pauseSliderOnHover(false)"
+                 class="relative bg-parchment rounded-3xl border-2 border-turmeric/70 shadow-xl p-5 sm:p-8 focus:outline-none">
+
+                <!-- Top Row: Frame Counter & Add Memory Pill -->
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-vermilion"></span>
+                        <span id="slider-counter" class="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-maroon">
+                            FRAME 3 OF 5
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="toggleSliderAutoplay()" aria-label="Toggle slideshow"
+                                class="w-9 h-9 rounded-full border border-turmeric/70 bg-parchmentDark/60 hover:bg-parchmentDark flex items-center justify-center cursor-pointer">
+                            <i id="slider-autoplay-icon" class="fa-solid fa-pause text-xs text-vermilion"></i>
+                        </button>
+                        <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-maroon hover:bg-vermilion text-parchment font-sans text-xs font-semibold tracking-wider uppercase shadow-sm transition-colors">
+                            <i class="fa-solid fa-plus text-turmericLight"></i>
+                            <span>Add Memory / Photo</span>
+                            <input type="file" accept="image/*" multiple class="hidden" onchange="handleGalleryUpload(event)">
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 3D Coverflow Viewport -->
+                <div id="memory-slider-viewport"
+                     class="coverflow-stage relative w-full h-[380px] sm:h-[470px] md:h-[510px] overflow-hidden cursor-grab active:cursor-grabbing">
+                    <div id="memory-coverflow-track" class="relative w-full h-full"></div>
+
+                    <!-- Left / Right Navigation Arrows -->
+                    <button type="button" onclick="prevMemorySlide()" aria-label="Previous memory"
+                            class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-40 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-parchment/90 hover:bg-maroon text-maroon hover:text-parchment border border-turmeric shadow-md flex items-center justify-center transition-colors cursor-pointer">
+                        <i class="fa-solid fa-chevron-left text-xs"></i>
+                    </button>
+                    <button type="button" onclick="nextMemorySlide()" aria-label="Next memory"
+                            class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-40 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-parchment/90 hover:bg-maroon text-maroon hover:text-parchment border border-turmeric shadow-md flex items-center justify-center transition-colors cursor-pointer">
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Bottom Caption & Dots -->
+                <div class="text-center mt-4">
+                    <p id="slider-odia-caption" class="font-odia text-xs sm:text-sm font-semibold text-vermilion">
+                        ହଳଦୀ ଓ ମଙ୍ଗଳକୃତ୍ୟ
+                    </p>
+                    <h4 id="slider-english-caption" class="font-serif text-2xl sm:text-3xl font-bold text-maroon mt-0.5">
+                        Haldi Radiance
+                    </h4>
+                    <p id="slider-sub-description" class="font-sans text-xs text-ink/70 mt-1">
+                        Auspicious Morning Blessings • Tap center frame to zoom
+                    </p>
+                    <div id="slider-dots" class="flex items-center justify-center gap-2 mt-4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         5. SACRED ODIA RITUALS & CEREMONIES
+         ========================================================= -->
+    <section id="ceremonies" class="py-16 sm:py-24 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12 reveal">
+                <p class="font-odia text-vermilion font-semibold text-sm sm:text-base">|| ମାଙ୍ଗଳିକ କାର୍ଯ୍ୟକ୍ରମ ||</p>
+                <h3 class="font-decorative text-2xl sm:text-4xl font-bold text-maroon mt-1">Sacred Odia Rituals</h3>
+                <p class="font-serif italic text-base sm:text-lg text-ink/75 mt-2">Join us across three days of devotion, shankha dhvani, and celebration</p>
+            </div>
+
+            <div class="space-y-5">
+                <!-- Ritual 1 -->
+                <div class="tala-patra-bg bg-white/85 border border-turmeric/60 rounded-2xl p-5 sm:p-6 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4 reveal">
+                    <div>
+                        <span class="font-odia text-xs font-bold text-vermilion">ହଳଦୀ ଓ ମଙ୍ଗଳକୃତ୍ୟ</span>
+                        <h4 class="font-serif text-xl sm:text-2xl font-bold text-maroon">The Haldi Ceremony</h4>
+                        <p class="font-serif text-sm sm:text-base text-ink/75 mt-0.5">Auspicious turmeric ceremony and family blessings at our residence in Balasore.</p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span id="display-ev1-date" class="inline-block px-3.5 py-1 rounded-full bg-maroon text-parchment font-sans text-xs font-medium">Jan 23, 2027 • 11:00 AM onwards</span>
+                        <p id="display-ev1-venue" class="font-sans text-xs text-ink/70 mt-1.5">Our Residence, Chunvati Road, Gopalgaon, Balasore, Odisha</p>
+                    </div>
+                </div>
+
+                <!-- Ritual 2 -->
+                <div class="tala-patra-bg bg-white/85 border border-turmeric/60 rounded-2xl p-5 sm:p-6 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4 reveal">
+                    <div>
+                        <span class="font-odia text-xs font-bold text-vermilion">ଶୁଭ ବିବାହ</span>
+                        <h4 class="font-serif text-xl sm:text-2xl font-bold text-maroon">The Auspicious Wedding</h4>
+                        <p class="font-serif text-sm sm:text-base text-ink/75 mt-0.5">Sacred wedding rituals and vows with the divine blessings of Lord Shri Jagannath.</p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span id="display-ev2-date" class="inline-block px-3.5 py-1 rounded-full bg-vermilion text-parchment font-sans text-xs font-medium">Jan 24, 2027 • 11:50 PM onwards</span>
+                        <p id="display-ev2-venue" class="font-sans text-xs text-ink/70 mt-1.5">NOCCI Residency, Kuruda, Balasore, Odisha</p>
+                    </div>
+                </div>
+
+                <!-- Ritual 3 -->
+                <div class="tala-patra-bg bg-white/85 border border-turmeric/60 rounded-2xl p-5 sm:p-6 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4 reveal">
+                    <div>
+                        <span class="font-odia text-xs font-bold text-vermilion">ପ୍ରୀତିଭୋଜ ଓ ଅଭ୍ୟର୍ଥନା</span>
+                        <h4 class="font-serif text-xl sm:text-2xl font-bold text-maroon">The Wedding Reception</h4>
+                        <p class="font-serif text-sm sm:text-base text-ink/75 mt-0.5">Evening celebration and wedding feast with family, elders, and cherished friends.</p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span id="display-ev3-date" class="inline-block px-3.5 py-1 rounded-full bg-leafGreen text-parchment font-sans text-xs font-medium">Jan 24, 2027 • 7:00 PM onwards</span>
+                        <p id="display-ev3-venue" class="font-sans text-xs text-ink/70 mt-1.5">NOCCI Residency, Kuruda, Balasore, Odisha</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         6. VENUE & RSVP SECTION
+         ========================================================= -->
+    <section id="venue" class="py-16 sm:py-24 px-4 bg-parchmentDark/45 border-t border-turmeric/30">
+        <div id="rsvp" class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Venue Card -->
+            <div class="pattachitra-frame bg-parchment rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal">
+                <div>
+                    <span class="font-odia text-xs font-bold text-vermilion">|| ବିବାହ ସ୍ଥଳ ||</span>
+                    <h3 class="font-decorative text-2xl sm:text-3xl font-bold text-maroon mt-1">Venue &amp; Hospitality</h3>
+                    <h4 id="display-main-venue" class="font-serif text-xl sm:text-2xl font-bold text-ink mt-4">
+                        NOCCI Residency, Balasore
+                    </h4>
+                    <p id="display-venue-address" class="font-serif text-base text-ink/80 mt-1">
+                        Kuruda, Balasore, Odisha (Residence: Chunvati Road, Gopalgaon, Balasore)
+                    </p>
+
+                    <!-- Stylized Heritage Map Graphic -->
+                    <div class="mt-5 rounded-2xl border border-turmeric/60 bg-parchmentDark/80 p-4 sm:p-5 relative overflow-hidden">
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                            <div>
+                                <p class="font-sans text-[10px] uppercase tracking-widest text-vermilion font-semibold">Kuruda • Balasore, Odisha</p>
+                                <p class="font-serif italic text-sm text-ink/80 mt-0.5">Scan or tap below for directions to NOCCI Residency</p>
+                            </div>
+                            <a id="display-map-link"
+                               href="https://maps.google.com/?q=NOCCI+Residency+Kuruda+Balasore+Odisha"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="w-full sm:w-auto justify-center shrink-0 inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-maroon hover:bg-vermilion text-parchment font-sans text-xs font-semibold transition-colors">
+                                <i class="fa-solid fa-location-dot text-turmericLight"></i>
+                                <span>Open in Google Maps</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 rounded-2xl bg-parchmentDark/60 border border-turmeric/40 px-4 py-3.5 space-y-2">
+                    <span class="block font-sans text-[10px] font-semibold uppercase tracking-widest text-vermilion">Family Contacts &amp; R.S.V.P.</span>
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-1">
+                        <span id="display-contact-person" class="font-serif text-base font-semibold text-ink">Shri Sanjay Kumar Rana</span>
+                        <span id="display-contact-phone" class="font-sans text-xs sm:text-sm font-semibold text-maroon">+91 94370 72442</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-1 pt-1.5 border-t border-turmeric/25">
+                        <span class="font-serif text-base font-semibold text-ink">Shri Bidhan Chandra Jena</span>
+                        <span class="font-sans text-xs sm:text-sm font-semibold text-maroon">+91 94375 79756</span>
+                    </div>
+                    <p class="font-serif italic text-xs text-ink/75 pt-1">
+                        With best compliments &amp; warmth: Smt. Subhashree Kamila &amp; Shri Sanjay Kumar Rana
+                    </p>
+                </div>
+            </div>
+
+            <!-- RSVP Card -->
+            <div class="pattachitra-frame bg-parchment rounded-3xl p-6 sm:p-8 reveal">
+                <span class="font-odia text-xs font-bold text-vermilion">|| ଆପଣଙ୍କ ଉପସ୍ଥିତି ଓ ଆଶୀର୍ବାଦ ||</span>
+                <h3 class="font-decorative text-2xl sm:text-3xl font-bold text-maroon mt-1">Kindly RSVP</h3>
+                <p class="font-serif italic text-base text-ink/75 mt-1">Please confirm your presence so we may host you with warmth.</p>
+
+                <form id="rsvp-form" onsubmit="handleRsvpSubmit(event)" class="mt-5 space-y-4">
+                    <div>
+                        <label for="rsvp-name" class="block font-sans text-xs font-semibold uppercase tracking-wider text-maroon mb-1">Full Name</label>
+                        <input id="rsvp-name" type="text" required placeholder="e.g., Sri Subrat Das & Family"
+                               class="w-full rounded-xl border border-turmeric/70 bg-white/90 px-4 py-2.5 font-serif text-base text-ink focus:outline-none focus:border-maroon">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="rsvp-attending" class="block font-sans text-xs font-semibold uppercase tracking-wider text-maroon mb-1">Attendance</label>
+                            <select id="rsvp-attending"
+                                    class="w-full rounded-xl border border-turmeric/70 bg-white/90 px-3.5 py-2.5 font-serif text-base text-ink focus:outline-none focus:border-maroon">
+                                <option value="Joyfully Attending">Joyfully Attending</option>
+                                <option value="Attending Wedding Only">Attending Wedding Only</option>
+                                <option value="Sending Blessings">Sending Warm Blessings</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="rsvp-guests" class="block font-sans text-xs font-semibold uppercase tracking-wider text-maroon mb-1">Number of Guests</label>
+                            <select id="rsvp-guests"
+                                    class="w-full rounded-xl border border-turmeric/70 bg-white/90 px-3.5 py-2.5 font-serif text-base text-ink focus:outline-none focus:border-maroon">
+                                <option value="1">1 Guest</option>
+                                <option value="2" selected>2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5+ Family Members</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="rsvp-message" class="block font-sans text-xs font-semibold uppercase tracking-wider text-maroon mb-1">Blessings &amp; Wishes</label>
+                        <textarea id="rsvp-message" rows="2" placeholder="Write your blessings for the couple..."
+                                  class="w-full rounded-xl border border-turmeric/70 bg-white/90 px-4 py-2 font-serif text-base text-ink focus:outline-none focus:border-maroon"></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="w-full py-3 rounded-xl bg-maroon hover:bg-vermilion text-parchment font-sans text-xs font-semibold uppercase tracking-[0.2em] shadow-md transition-colors cursor-pointer">
+                        Send Blessings &amp; Confirm RSVP
+                    </button>
+                </form>
+
+                <div id="rsvp-confirmation-box" class="hidden mt-4 rounded-xl bg-leafGreen/10 border border-leafGreen/40 p-3.5 text-center">
+                    <p id="rsvp-confirmation-text" class="font-serif text-sm font-semibold text-leafGreen"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         7. ROYAL MAROON FOOTER
+         ========================================================= -->
+    <footer class="bg-maroon text-parchment border-t-2 border-turmeric py-12 px-4 text-center">
+        <p class="font-odia text-turmericLight text-sm sm:text-base font-semibold tracking-wider">
+            || ଶୁଭମସ୍ତୁ || ଜୟ ଜଗନ୍ନାଥ ||
+        </p>
+        <h4 id="footer-couple-names" class="font-decorative text-2xl sm:text-3xl tracking-wider text-parchment mt-2">
+            Sumana &amp; Kunal
+        </h4>
+        <p class="font-serif italic text-parchment/80 text-sm sm:text-base mt-1">
+            "Life's most beautiful celebrations become even more meaningful, when shared with those we cherish."
+        </p>
+
+        <!-- Shared Hidden File Input for Marriage Card PDF -->
+        <input id="marriage-card-pdf-input" type="file" accept="application/pdf,.pdf" class="hidden" onchange="handleMarriageCardUpload(event)">
+
+        <!-- Footer Action Row: Copy Invitation Link + Upload / Download Marriage Card (PDF) -->
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+            <button type="button" onclick="copyShareLink()"
+                    class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-turmeric/70 bg-parchment/10 hover:bg-parchment/20 text-turmericLight font-sans text-xs font-medium transition-colors cursor-pointer">
+                <i class="fa-solid fa-share-nodes"></i>
+                <span>Copy Invitation Link</span>
+            </button>
+
+            <!-- State 1: Upload Button (Shown when no PDF is uploaded) -->
+            <button id="footer-upload-card-btn" type="button" onclick="triggerMarriageCardUpload()"
+                    class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-turmeric/70 bg-parchment/10 hover:bg-parchment/20 text-turmericLight font-sans text-xs font-medium transition-colors cursor-pointer">
+                <i class="fa-solid fa-file-arrow-up"></i>
+                <span>Upload Marriage Card (PDF)</span>
+            </button>
+
+            <!-- State 2: Download + Delete Controls (Persists after upload until deleted) -->
+            <div id="footer-download-card-group" class="hidden items-center gap-1.5">
+                <a id="footer-download-card-link" href="#" download="Sumana_Kunal_Wedding_Card.pdf"
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-turmeric bg-turmeric hover:bg-turmericLight text-ink font-sans text-xs font-semibold shadow-sm transition-colors cursor-pointer">
+                    <i class="fa-solid fa-file-arrow-down text-maroon"></i>
+                    <span id="footer-download-card-label">Download Marriage Card (PDF)</span>
+                </a>
+                <button type="button" onclick="deleteMarriageCardPdf()" title="Delete Uploaded Marriage Card PDF" aria-label="Delete Uploaded Marriage Card PDF"
+                        class="w-9 h-9 rounded-full border border-turmeric/70 bg-parchment/10 hover:bg-vermilion text-turmericLight hover:text-white flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-trash-can text-xs"></i>
+                </button>
+            </div>
+        </div>
+
+        <p class="font-sans text-[11px] text-parchment/55 mt-6">
+            Crafted in Kalinga Pattachitra &amp; Sambalpuri Heritage Style
+        </p>
+    </footer>
+
+    <!-- =========================================================
+         8. FULL-SCREEN MEMORY LIGHTBOX MODAL
+         ========================================================= -->
+    <div id="lightbox-modal" onclick="if(event.target===this) closeLightbox()"
+         class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-xs items-center justify-center p-4">
+        <button type="button" onclick="closeLightbox()" aria-label="Close lightbox"
+                class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-vermilion text-white flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button type="button" onclick="lightboxPrev()" aria-label="Previous image"
+                class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/15 hover:bg-maroon text-white flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="max-w-xl w-full text-center">
+            <img id="lightbox-img" src="" alt="Memory Preview"
+                 class="max-h-[72vh] mx-auto rounded-2xl border-2 border-turmeric shadow-2xl object-contain">
+            <p id="lightbox-odia" class="font-odia text-turmericLight text-xs sm:text-sm mt-3"></p>
+            <h4 id="lightbox-caption" class="font-serif text-white text-xl sm:text-2xl font-bold"></h4>
+            <p id="lightbox-counter" class="font-sans text-white/60 text-xs mt-1"></p>
+        </div>
+
+        <button type="button" onclick="lightboxNext()" aria-label="Next image"
+                class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/15 hover:bg-maroon text-white flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- =========================================================
+         9. LIVE PERSONALIZE INVITE DRAWER
+         ========================================================= -->
+    <div id="customize-backdrop" onclick="closeCustomizeDrawer()" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs"></div>
+    <aside id="customize-drawer"
+           class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-parchment border-l-2 border-turmeric shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="px-6 py-4 bg-maroon text-parchment flex items-center justify-between border-b border-turmeric">
+            <div>
+                <h3 class="font-decorative text-lg font-bold">Personalize Invitation</h3>
+                <p class="font-sans text-[11px] text-parchment/75">Changes update live on your invitation</p>
+            </div>
+            <button type="button" onclick="closeCustomizeDrawer()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto space-y-5 flex-1 font-sans text-xs">
+            <!-- Sacred Crest / Deity Emblem -->
+            <div class="space-y-2 pb-4 border-b border-turmeric/40">
+                <h4 class="font-bold uppercase tracking-wider text-maroon">Sacred Crest / Emblem</h4>
+                <div class="flex flex-wrap items-center gap-2">
+                    <label class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-parchmentDark border border-turmeric/70 text-maroon font-semibold cursor-pointer hover:bg-maroon hover:text-parchment transition-colors">
+                        <i class="fa-solid fa-image"></i>
+                        <span id="drawer-crest-btn-label">Upload Crest Image</span>
+                        <input type="file" accept="image/*" class="hidden" onchange="updateCrestPhoto(event)">
+                    </label>
+                    <button id="drawer-crest-remove-btn" type="button" onclick="removeCrestPhoto()"
+                            class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-vermilion/10 border border-vermilion/30 text-vermilion font-semibold hover:bg-vermilion hover:text-parchment transition-colors cursor-pointer">
+                        <i class="fa-solid fa-trash-can"></i>
+                        <span>Remove</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bride Details -->
+            <div class="space-y-2.5 pb-4 border-b border-turmeric/40">
+                <h4 class="font-bold uppercase tracking-wider text-maroon">Bride Details</h4>
+                <div class="flex flex-wrap items-center gap-2">
+                    <label class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-parchmentDark border border-turmeric/70 text-maroon font-semibold cursor-pointer hover:bg-maroon hover:text-parchment transition-colors">
+                        <i class="fa-solid fa-camera"></i>
+                        <span id="drawer-bride-photo-label">Upload Bride Photo</span>
+                        <input type="file" accept="image/*" class="hidden" onchange="updatePortraitPhoto(event, 'bride')">
+                    </label>
+                    <button id="drawer-bride-photo-remove" type="button" onclick="removePortraitPhoto('bride')"
+                            class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-vermilion/10 border border-vermilion/30 text-vermilion font-semibold hover:bg-vermilion hover:text-parchment transition-colors cursor-pointer">
+                        <i class="fa-solid fa-trash-can"></i>
+                        <span>Remove</span>
+                    </button>
+                </div>
+                <input id="input-bride-name" type="text" value="Sumana Rana (Lira)" oninput="liveUpdateInvitation()" placeholder="Bride Full Name"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-bride-bio" type="text" value="Elder daughter of Smt. Subhashree Kamila & Shri Sanjay Kumar Rana, celebrating love and cherished Odia traditions." oninput="liveUpdateInvitation()" placeholder="Bride Bio"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-bride-parents" type="text" value="Smt. Subhashree Kamila & Shri Sanjay Kumar Rana" oninput="liveUpdateInvitation()" placeholder="Bride Parents"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-bride-lineage" type="text" value="Granddaughter of Late Ratan Kumar Rana & Smt. Kamala Rana • Gopalgaon, Balasore, Odisha" oninput="liveUpdateInvitation()" placeholder="Bride Lineage"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+            </div>
+
+            <!-- Groom Details -->
+            <div class="space-y-2.5 pb-4 border-b border-turmeric/40">
+                <h4 class="font-bold uppercase tracking-wider text-maroon">Groom Details</h4>
+                <div class="flex flex-wrap items-center gap-2">
+                    <label class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-parchmentDark border border-turmeric/70 text-maroon font-semibold cursor-pointer hover:bg-maroon hover:text-parchment transition-colors">
+                        <i class="fa-solid fa-camera"></i>
+                        <span id="drawer-groom-photo-label">Upload Groom Photo</span>
+                        <input type="file" accept="image/*" class="hidden" onchange="updatePortraitPhoto(event, 'groom')">
+                    </label>
+                    <button id="drawer-groom-photo-remove" type="button" onclick="removePortraitPhoto('groom')"
+                            class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-vermilion/10 border border-vermilion/30 text-vermilion font-semibold hover:bg-vermilion hover:text-parchment transition-colors cursor-pointer">
+                        <i class="fa-solid fa-trash-can"></i>
+                        <span>Remove</span>
+                    </button>
+                </div>
+                <input id="input-groom-name" type="text" value="Kunal Roy" oninput="liveUpdateInvitation()" placeholder="Groom Full Name"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-groom-bio" type="text" value="Only son of Smt. Pinkina Roy & Shri Dylan Roy, uniting two families with warmth, devotion, and joy." oninput="liveUpdateInvitation()" placeholder="Groom Bio"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-groom-parents" type="text" value="Smt. Pinkina Roy & Shri Dylan Roy" oninput="liveUpdateInvitation()" placeholder="Groom Parents"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-groom-lineage" type="text" value="Of Kalinga Nagar, Bhubaneswar, Odisha" oninput="liveUpdateInvitation()" placeholder="Groom Lineage"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+            </div>
+
+            <!-- Date & Venue Details -->
+            <div class="space-y-2.5">
+                <h4 class="font-bold uppercase tracking-wider text-maroon">Date &amp; Venue</h4>
+                <input id="input-wedding-date-text" type="text" value="JANUARY 23 – 24, 2027" oninput="liveUpdateInvitation()" placeholder="Display Date Range"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-countdown-date" type="datetime-local" value="2027-01-24T23:50" oninput="liveUpdateInvitation()"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-wedding-city" type="text" value="NOCCI RESIDENCY, KURUDA, BALASORE, ODISHA" oninput="liveUpdateInvitation()" placeholder="Hero Venue & City"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-main-venue" type="text" value="NOCCI Residency, Balasore" oninput="liveUpdateInvitation()" placeholder="Main Venue Name"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-venue-address" type="text" value="Kuruda, Balasore, Odisha (Residence: Chunvati Road, Gopalgaon, Balasore)" oninput="liveUpdateInvitation()" placeholder="Full Venue Address"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-contact-person" type="text" value="Shri Sanjay Kumar Rana" oninput="liveUpdateInvitation()" placeholder="Contact Person"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+                <input id="input-contact-phone" type="text" value="+91 94370 72442" oninput="liveUpdateInvitation()" placeholder="Contact Phone"
+                       class="w-full rounded-lg border border-turmeric/70 bg-white px-3 py-2 text-ink">
+            </div>
+
+            <!-- Synchronized Marriage Card (PDF) Control -->
+            <div class="space-y-2.5 pt-4 border-t border-turmeric/40">
+                <h4 class="font-bold uppercase tracking-wider text-maroon">Marriage Card (PDF)</h4>
+                <p id="drawer-pdf-status" class="text-[11px] text-ink/75">
+                    No marriage card PDF uploaded yet. Upload a PDF to enable guest downloads in the footer.
+                </p>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button id="drawer-upload-card-btn" type="button" onclick="triggerMarriageCardUpload()"
+                            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-parchmentDark border border-turmeric/70 text-maroon font-semibold hover:bg-turmeric/20 transition-colors cursor-pointer">
+                        <i class="fa-solid fa-file-arrow-up"></i>
+                        <span>Upload Marriage Card (PDF)</span>
+                    </button>
+                    <a id="drawer-download-card-link" href="#" download="Sumana_Kunal_Wedding_Card.pdf"
+                       class="hidden items-center gap-1.5 px-3.5 py-2 rounded-lg bg-maroon text-parchment font-semibold hover:bg-vermilion transition-colors cursor-pointer">
+                        <i class="fa-solid fa-file-arrow-down text-turmericLight"></i>
+                        <span>Download PDF</span>
+                    </a>
+                    <button id="drawer-delete-card-btn" type="button" onclick="deleteMarriageCardPdf()"
+                            class="hidden items-center gap-1.5 px-3 py-2 rounded-lg border border-vermilion/50 text-vermilion font-semibold hover:bg-vermilion/10 transition-colors cursor-pointer">
+                        <i class="fa-solid fa-trash-can"></i>
+                        <span>Delete</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-4 bg-parchmentDark border-t border-turmeric/50 flex items-center justify-between gap-3">
+            <button type="button" onclick="resetInvitationDefaults()"
+                    class="px-4 py-2 rounded-xl border border-maroon/40 text-maroon font-sans text-xs font-semibold hover:bg-maroon/10 cursor-pointer">
+                Reset Defaults
+            </button>
+            <button type="button" onclick="closeCustomizeDrawer()"
+                    class="px-5 py-2 rounded-xl bg-maroon text-parchment font-sans text-xs font-semibold hover:bg-vermilion cursor-pointer">
+                Done
+            </button>
+        </div>
+    </aside>
+
+    <!-- Custom Toast Notification (No alert() used) -->
+    <div id="toast-notification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-maroon text-parchment px-5 py-3 rounded-full shadow-xl border border-turmeric flex items-center gap-2.5 text-sm font-sans pointer-events-none opacity-0 transition-opacity duration-300">
+        <i class="fa-solid fa-sparkles text-turmericLight"></i>
+        <span id="toast-text">Action completed</span>
+    </div>
+
+    <!-- Floating Bottom-Right "Personalize Invite" Pill Button -->
+    <button onclick="openCustomizeDrawer()" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 bg-ink hover:bg-maroon text-parchment font-sans text-xs font-medium tracking-wide px-4 py-3 rounded-full shadow-xl border border-turmeric/70 transition-all hover:scale-105 cursor-pointer">
+        <i class="fa-solid fa-pen text-turmericLight text-[11px]"></i>
+        <span>Personalize Invite</span>
+    </button>
+
+    <!-- =========================================================
+         JAVASCRIPT LOGIC
+         ========================================================= -->
+    <script>
+        // 0. Envelope Gate Unseal Controls
+        let isEnvelopeOpening = false;
+        function unsealInvitation() {
+            const gate = document.getElementById('envelope-gate');
+            if (!gate || isEnvelopeOpening || gate.classList.contains('is-opened')) return;
+            isEnvelopeOpening = true;
+            gate.classList.add('is-opening');
+
+            setTimeout(() => {
+                gate.classList.add('is-opened');
+                document.body.classList.remove('overflow-hidden');
+                setTimeout(() => {
+                    gate.style.display = 'none';
+                    isEnvelopeOpening = false;
+                }, 900);
+            }, 650);
+        }
+
+        function openEnvelopeGate() {
+            const gate = document.getElementById('envelope-gate');
+            if (!gate) return;
+            isEnvelopeOpening = false;
+            gate.style.display = 'flex';
+            gate.classList.remove('is-opening', 'is-opened');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        // 1. Floating Lotus Petals Generator
+        let petalsEnabled = true;
+        function createLotusPetals() {
+            const container = document.getElementById('petals-container');
+            if (!container) return;
+            container.innerHTML = '';
+            const colors = ['#e68a6e', '#f3d266', '#d4af37', '#b22222'];
+            for (let i = 0; i < 16; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                const size = 10 + Math.random() * 10;
+                const left = Math.random() * 100;
+                const duration = 11 + Math.random() * 10;
+                const delay = Math.random() * -18;
+                const color = colors[i % colors.length];
+
+                petal.style.left = `${left}%`;
+                petal.style.animationDuration = `${duration}s`;
+                petal.style.animationDelay = `${delay}s`;
+                petal.innerHTML = `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="${color}" opacity="0.55"><path d="M12 2C7 7 5 12 12 22C19 12 17 7 12 2Z"/></svg>`;
+                container.appendChild(petal);
+            }
+        }
+
+        function togglePetals() {
+            const container = document.getElementById('petals-container');
+            if (!container) return;
+            petalsEnabled = !petalsEnabled;
+            container.style.display = petalsEnabled ? 'block' : 'none';
+            showToast(petalsEnabled ? 'Sacred lotus petals enabled' : 'Floating petals paused');
+        }
+
+        // 2. Live Wedding Countdown Timer
+        let targetWeddingDate = new Date('2027-01-24T23:50:00').getTime();
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = Math.max(0, targetWeddingDate - now);
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((diff / 1000 / 60) % 60);
+            const seconds = Math.floor((diff / 1000) % 60);
+
+            const dEl = document.getElementById('cd-days');
+            const hEl = document.getElementById('cd-hours');
+            const mEl = document.getElementById('cd-minutes');
+            const sEl = document.getElementById('cd-seconds');
+            if (dEl) dEl.textContent = String(days).padStart(2, '0');
+            if (hEl) hEl.textContent = String(hours).padStart(2, '0');
+            if (mEl) mEl.textContent = String(minutes).padStart(2, '0');
+            if (sEl) sEl.textContent = String(seconds).padStart(2, '0');
+        }
+
+        // 3. 3D Coverflow Gallery Slider State & Controls
+        const galleryMemories = [
+            {
+                src: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80',
+                odia: 'ନିର୍ବନ୍ଧ ଓ ଆଶୀର୍ବାଦ',
+                title: 'Sacred Betrothal',
+                desc: 'Family Blessings & Ring Exchange • Tap center frame to zoom'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80',
+                odia: 'ସମ୍ବଲପୁରୀ ପାଟ ଓ ଶୃଙ୍ଗାର',
+                title: 'Bridal Grace in Sambalpuri',
+                desc: 'Handwoven Crimson Silk Heritage • Tap center frame to zoom'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80',
+                odia: 'ହଳଦୀ ଓ ମଙ୍ଗଳକୃତ୍ୟ',
+                title: 'Haldi Radiance',
+                desc: 'Auspicious Morning Blessings • Tap center frame to zoom'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=900&q=80',
+                odia: 'ବରଯାତ୍ରୀ ଆଗମନ',
+                title: 'Royal Procession',
+                desc: 'Conch Shells & Traditional Welcome • Tap center frame to zoom'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80',
+                odia: 'ହସ୍ତଗ୍ରନ୍ଥି ଓ ସପ୍ତପଦୀ',
+                title: 'Eternal Vows by the Sacred Fire',
+                desc: 'United for Seven Lifetimes • Tap center frame to zoom'
+            }
+        ];
+
+        let activeSlideIndex = 2;
+        let isSliderAutoplay = true;
+        let isSliderHovered = false;
+        let sliderAutoplayInterval = null;
+
+        function renderMemorySlider() {
+            const track = document.getElementById('memory-coverflow-track');
+            const dotsContainer = document.getElementById('slider-dots');
+            if (!track || !dotsContainer) return;
+
+            track.innerHTML = '';
+            dotsContainer.innerHTML = '';
+
+            galleryMemories.forEach((item, idx) => {
+                const card = document.createElement('div');
+                card.className = 'coverflow-card w-[205px] sm:w-[300px] md:w-[340px] h-[285px] sm:h-[390px] md:h-[420px] rounded-2xl overflow-hidden border-2 border-turmeric bg-parchmentDark select-none';
+                card.dataset.index = idx;
+                card.innerHTML = `
+                    <img src="${item.src}"
+                         alt="${item.title}"
+                         onerror="this.src='https://placehold.co/600x800/6b0f1a/fdf6e3?text=Sacred+Memory'"
+                         class="w-full h-full object-cover pointer-events-none">
+                    <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/75 via-black/30 to-transparent pointer-events-none"></div>
+                    <span class="absolute bottom-3 left-3.5 right-3.5 text-left font-serif italic text-sm text-parchment/95 truncate pointer-events-none">
+                        ${item.title}
+                    </span>
+                `;
+                card.addEventListener('click', () => {
+                    if (idx === activeSlideIndex) {
+                        openLightbox(idx);
+                    } else {
+                        activeSlideIndex = idx;
+                        updateSliderPosition();
+                    }
+                });
+                track.appendChild(card);
+
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.ariaLabel = `Go to frame ${idx + 1}`;
+                dot.className = 'h-2 rounded-full transition-all cursor-pointer';
+                dot.addEventListener('click', () => {
+                    activeSlideIndex = idx;
+                    updateSliderPosition();
+                });
+                dotsContainer.appendChild(dot);
+            });
+
+            updateSliderPosition();
+        }
+
+        function updateSliderPosition() {
+            const cards = document.querySelectorAll('.coverflow-card');
+            const dots = document.querySelectorAll('#slider-dots button');
+            const total = galleryMemories.length;
+            if (!total) return;
+
+            const isMobile = window.innerWidth < 640;
+            const xSpacing = isMobile ? 145 : 235;
+
+            cards.forEach((card, idx) => {
+                let offset = idx - activeSlideIndex;
+                if (offset > Math.floor(total / 2)) offset -= total;
+                if (offset < -Math.floor(total / 2)) offset += total;
+
+                const absOffset = Math.abs(offset);
+                if (absOffset > 2) {
+                    card.style.opacity = '0';
+                    card.style.pointerEvents = 'none';
+                    card.style.transform = `translate(-50%, -50%) translateX(${offset * xSpacing}px) scale(0.65)`;
+                    return;
+                }
+
+                const translateX = offset * xSpacing;
+                const translateZ = -absOffset * 130;
+                const rotateY = offset * -24;
+                const scale = offset === 0 ? 1 : Math.max(0.74, 1 - absOffset * 0.13);
+
+                card.style.opacity = offset === 0 ? '1' : String(Math.max(0.45, 1 - absOffset * 0.26));
+                card.style.filter = offset === 0 ? 'brightness(1)' : 'brightness(0.82)';
+                card.style.zIndex = String(20 - absOffset);
+                card.style.pointerEvents = 'auto';
+                card.style.cursor = offset === 0 ? 'zoom-in' : 'pointer';
+                card.style.boxShadow = offset === 0
+                    ? '0 24px 48px -12px rgba(107, 15, 26, 0.35)'
+                    : '0 10px 25px -8px rgba(45, 26, 18, 0.25)';
+                card.style.transform = `translate(-50%, -50%) translateX(${translateX}px) translateZ(${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`;
+            });
+
+            dots.forEach((dot, idx) => {
+                if (idx === activeSlideIndex) {
+                    dot.className = 'h-2 w-7 rounded-full bg-maroon transition-all cursor-pointer';
+                } else {
+                    dot.className = 'h-2 w-2 rounded-full bg-turmeric/50 hover:bg-turmeric transition-all cursor-pointer';
+                }
+            });
+
+            const current = galleryMemories[activeSlideIndex];
+            const counterEl = document.getElementById('slider-counter');
+            const odiaEl = document.getElementById('slider-odia-caption');
+            const engEl = document.getElementById('slider-english-caption');
+            const descEl = document.getElementById('slider-sub-description');
+
+            if (counterEl) counterEl.textContent = `FRAME ${activeSlideIndex + 1} OF ${total}`;
+            if (odiaEl && current) odiaEl.textContent = current.odia;
+            if (engEl && current) engEl.textContent = current.title;
+            if (descEl && current) descEl.textContent = current.desc;
+        }
+
+        function nextMemorySlide() {
+            activeSlideIndex = (activeSlideIndex + 1) % galleryMemories.length;
+            updateSliderPosition();
+        }
+
+        function prevMemorySlide() {
+            activeSlideIndex = (activeSlideIndex - 1 + galleryMemories.length) % galleryMemories.length;
+            updateSliderPosition();
+        }
+
+        function pauseSliderOnHover(paused) {
+            isSliderHovered = Boolean(paused);
+        }
+
+        function toggleSliderAutoplay() {
+            isSliderAutoplay = !isSliderAutoplay;
+            const icon = document.getElementById('slider-autoplay-icon');
+            if (icon) {
+                icon.className = isSliderAutoplay
+                    ? 'fa-solid fa-pause text-xs text-vermilion'
+                    : 'fa-solid fa-play text-xs text-maroon';
+            }
+            showToast(isSliderAutoplay ? 'Slideshow resumed' : 'Slideshow paused');
+        }
+
+        function startAutoplayTimer() {
+            if (sliderAutoplayInterval) clearInterval(sliderAutoplayInterval);
+            sliderAutoplayInterval = setInterval(() => {
+                if (isSliderAutoplay && !isSliderHovered) {
+                    nextMemorySlide();
+                }
+            }, 4200);
+        }
+
+        function initSliderInteractions() {
+            const viewport = document.getElementById('memory-slider-viewport');
+            const wrapper = document.getElementById('memory-slider-wrapper');
+            if (!viewport) return;
+
+            let startX = 0;
+            let isDragging = false;
+
+            viewport.addEventListener('pointerdown', (e) => {
+                startX = e.clientX;
+                isDragging = true;
+            });
+
+            viewport.addEventListener('pointerup', (e) => {
+                if (!isDragging) return;
+                isDragging = false;
+                const diff = e.clientX - startX;
+                if (Math.abs(diff) > 40) {
+                    if (diff < 0) nextMemorySlide();
+                    else prevMemorySlide();
+                }
+            });
+
+            if (wrapper) {
+                wrapper.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowRight') nextMemorySlide();
+                    if (e.key === 'ArrowLeft') prevMemorySlide();
+                });
+            }
+
+            window.addEventListener('resize', updateSliderPosition);
+        }
+
+        function handleGalleryUpload(event) {
+            const files = Array.from(event.target.files || []);
+            if (!files.length) return;
+
+            files.forEach((file) => {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const cleanName = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
+                    galleryMemories.push({
+                        src: e.target.result,
+                        odia: 'ମଧୁର ସ୍ମୃତି',
+                        title: cleanName || 'Cherished Celebration',
+                        desc: 'Added to Wedding Album • Tap center frame to zoom'
+                    });
+                    activeSlideIndex = galleryMemories.length - 1;
+                    renderMemorySlider();
+                };
+                reader.readAsDataURL(file);
+            });
+            showToast(`${files.length} memory photo${files.length > 1 ? 's' : ''} added!`);
+            event.target.value = '';
+        }
+
+        // 4. Full-Screen Lightbox Modal
+        let lightboxIndex = 0;
+        function openLightbox(index) {
+            const modal = document.getElementById('lightbox-modal');
+            if (!modal || !galleryMemories.length) return;
+            lightboxIndex = index;
+            updateLightboxView();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function updateLightboxView() {
+            const item = galleryMemories[lightboxIndex];
+            if (!item) return;
+            const img = document.getElementById('lightbox-img');
+            const odia = document.getElementById('lightbox-odia');
+            const cap = document.getElementById('lightbox-caption');
+            const cnt = document.getElementById('lightbox-counter');
+            if (img) img.src = item.src;
+            if (odia) odia.textContent = item.odia;
+            if (cap) cap.textContent = item.title;
+            if (cnt) cnt.textContent = `Frame ${lightboxIndex + 1} of ${galleryMemories.length}`;
+        }
+
+        function lightboxPrev() {
+            lightboxIndex = (lightboxIndex - 1 + galleryMemories.length) % galleryMemories.length;
+            updateLightboxView();
+        }
+
+        function lightboxNext() {
+            lightboxIndex = (lightboxIndex + 1) % galleryMemories.length;
+            updateLightboxView();
+        }
+
+        // 5. RSVP Form & Clipboard Share
+        function handleRsvpSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('rsvp-name')?.value.trim() || 'Honored Guest';
+            const status = document.getElementById('rsvp-attending')?.value || 'Joyfully Attending';
+            const guests = document.getElementById('rsvp-guests')?.value || '2';
+
+            const box = document.getElementById('rsvp-confirmation-box');
+            const text = document.getElementById('rsvp-confirmation-text');
+            if (box && text) {
+                text.textContent = `Dhanyabad, ${name}! Recorded "${status}" for ${guests} guest(s).`;
+                box.classList.remove('hidden');
+            }
+            showToast('Your blessings & RSVP have been recorded!');
+            event.target.reset();
+        }
+
+        function copyShareLink() {
+            const tempInput = document.createElement('input');
+            tempInput.value = window.location.href;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Invitation link copied to clipboard!');
+            } catch (err) {
+                showToast('Ready to share this invitation!');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const text = document.getElementById('toast-text');
+            if (!toast || !text) return;
+            text.textContent = message;
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 3000);
+        }
+
+        // 6. Live Personalize Invitation Drawer Controls
+        function openCustomizeDrawer() {
+            document.getElementById('customize-backdrop')?.classList.remove('hidden');
+            document.getElementById('customize-drawer')?.classList.remove('translate-x-full');
+        }
+
+        function closeCustomizeDrawer() {
+            document.getElementById('customize-backdrop')?.classList.add('hidden');
+            document.getElementById('customize-drawer')?.classList.add('translate-x-full');
+        }
+
+        function liveUpdateInvitation() {
+            const brideFull = document.getElementById('input-bride-name')?.value.trim() || 'Sumana Rana (Lira)';
+            const groomFull = document.getElementById('input-groom-name')?.value.trim() || 'Kunal Roy';
+            const brideFirst = brideFull.split(' ')[0] || 'Sumana';
+            const groomFirst = groomFull.split(' ')[0] || 'Kunal';
+
+            const brideBio = document.getElementById('input-bride-bio')?.value || '';
+            const brideParents = document.getElementById('input-bride-parents')?.value || '';
+            const brideLineage = document.getElementById('input-bride-lineage')?.value || '';
+
+            const groomBio = document.getElementById('input-groom-bio')?.value || '';
+            const groomParents = document.getElementById('input-groom-parents')?.value || '';
+            const groomLineage = document.getElementById('input-groom-lineage')?.value || '';
+
+            const dateText = document.getElementById('input-wedding-date-text')?.value || '';
+            const countdownStr = document.getElementById('input-countdown-date')?.value;
+            const cityText = document.getElementById('input-wedding-city')?.value || '';
+            const mainVenue = document.getElementById('input-main-venue')?.value || '';
+            const venueAddress = document.getElementById('input-venue-address')?.value || '';
+            const contactPerson = document.getElementById('input-contact-person')?.value || '';
+            const contactPhone = document.getElementById('input-contact-phone')?.value || '';
+
+            const setText = (id, val) => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = val;
+            };
+
+            setText('gate-couple-names', `${brideFirst.toUpperCase()} & ${groomFirst.toUpperCase()}`);
+            setText('nav-monogram-badge', `${brideFirst.charAt(0).toUpperCase()}&${groomFirst.charAt(0).toUpperCase()}`);
+            setText('nav-couple-title', `${brideFirst} & ${groomFirst}`);
+            setText('footer-couple-names', `${brideFirst} & ${groomFirst}`);
+            setText('display-bride-name', brideFull);
+            setText('card-bride-name', brideFull);
+            setText('display-bride-bio', brideBio);
+            setText('display-bride-parents', brideParents);
+            setText('hero-bride-parents', `Elder daughter of ${brideParents}`);
+            setText('display-bride-lineage', brideLineage);
+
+            setText('display-groom-name', groomFull);
+            setText('card-groom-name', groomFull);
+            setText('display-groom-bio', groomBio);
+            setText('display-groom-parents', groomParents);
+            setText('hero-groom-parents', `Only son of ${groomParents}`);
+            setText('display-groom-lineage', groomLineage);
+
+            setText('display-wedding-date-text', dateText);
+            setText('display-wedding-city', cityText);
+            setText('display-wedding-hashtag', `#${brideFirst}Weds${groomFirst}`);
+            setText('display-main-venue', mainVenue);
+            setText('display-venue-address', venueAddress);
+            setText('display-contact-person', contactPerson);
+            setText('display-contact-phone', contactPhone);
+
+            const mapLink = document.getElementById('display-map-link');
+            if (mapLink && mainVenue) {
+                mapLink.href = `https://maps.google.com/?q=${encodeURIComponent(mainVenue)}`;
+            }
+
+            if (countdownStr) {
+                const parsed = new Date(countdownStr).getTime();
+                if (!isNaN(parsed)) {
+                    targetWeddingDate = parsed;
+                    updateCountdown();
+                }
+            }
+        }
+
+        function updatePortraitPhoto(event, role) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                const img = document.getElementById(`display-${role}-photo`);
+                const placeholder = document.getElementById(`${role}-upload-placeholder`);
+                const actions = document.getElementById(`${role}-photo-actions`);
+                const drawerLabel = document.getElementById(`drawer-${role}-photo-label`);
+                const drawerRemove = document.getElementById(`drawer-${role}-photo-remove`);
+
+                if (img) {
+                    img.src = e.target.result;
+                    img.classList.remove('hidden');
+                }
+                if (placeholder) placeholder.classList.add('hidden');
+                if (actions) {
+                    actions.classList.remove('hidden');
+                    actions.classList.add('flex');
+                }
+                if (drawerLabel) {
+                    drawerLabel.textContent = role === 'bride' ? 'Change Bride Photo' : 'Change Groom Photo';
+                }
+                if (drawerRemove) drawerRemove.classList.remove('hidden');
+                showToast(`${role === 'bride' ? 'Bride' : 'Groom'} portrait uploaded!`);
+            };
+            reader.readAsDataURL(file);
+            event.target.value = '';
+        }
+
+        function removePortraitPhoto(role) {
+            const img = document.getElementById(`display-${role}-photo`);
+            const placeholder = document.getElementById(`${role}-upload-placeholder`);
+            const actions = document.getElementById(`${role}-photo-actions`);
+            const drawerLabel = document.getElementById(`drawer-${role}-photo-label`);
+            const drawerRemove = document.getElementById(`drawer-${role}-photo-remove`);
+
+            if (img) {
+                img.src = '';
+                img.classList.add('hidden');
+            }
+            if (placeholder) placeholder.classList.remove('hidden');
+            if (actions) {
+                actions.classList.add('hidden');
+                actions.classList.remove('flex');
+            }
+            if (drawerLabel) {
+                drawerLabel.textContent = role === 'bride' ? 'Upload Bride Photo' : 'Upload Groom Photo';
+            }
+            if (drawerRemove) drawerRemove.classList.add('hidden');
+            showToast(`${role === 'bride' ? 'Bride' : 'Groom'} portrait removed`);
+        }
+
+        function updateCrestPhoto(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                const img = document.getElementById('display-crest-photo');
+                const trigger = document.getElementById('crest-upload-trigger');
+                const previewWrap = document.getElementById('crest-preview-wrapper');
+                const drawerLabel = document.getElementById('drawer-crest-btn-label');
+                const drawerRemove = document.getElementById('drawer-crest-remove-btn');
+
+                if (img) img.src = e.target.result;
+                if (trigger) trigger.classList.add('hidden');
+                if (previewWrap) {
+                    previewWrap.classList.remove('hidden');
+                    previewWrap.classList.add('flex');
+                }
+                if (drawerLabel) drawerLabel.textContent = 'Change Crest Image';
+                if (drawerRemove) drawerRemove.classList.remove('hidden');
+                showToast('Sacred crest image uploaded!');
+            };
+            reader.readAsDataURL(file);
+            event.target.value = '';
+        }
+
+        function removeCrestPhoto() {
+            const img = document.getElementById('display-crest-photo');
+            const trigger = document.getElementById('crest-upload-trigger');
+            const previewWrap = document.getElementById('crest-preview-wrapper');
+            const drawerLabel = document.getElementById('drawer-crest-btn-label');
+            const drawerRemove = document.getElementById('drawer-crest-remove-btn');
+
+            if (img) img.src = '';
+            if (previewWrap) {
+                previewWrap.classList.add('hidden');
+                previewWrap.classList.remove('flex');
+            }
+            if (trigger) trigger.classList.remove('hidden');
+            if (drawerLabel) drawerLabel.textContent = 'Upload Crest Image';
+            if (drawerRemove) drawerRemove.classList.add('hidden');
+            showToast('Sacred crest image removed');
+        }
+
+        function resetInvitationDefaults() {
+            document.getElementById('input-bride-name').value = 'Sumana Rana (Lira)';
+            document.getElementById('input-bride-bio').value = 'Elder daughter of Smt. Subhashree Kamila & Shri Sanjay Kumar Rana, celebrating love and cherished Odia traditions.';
+            document.getElementById('input-bride-parents').value = 'Smt. Subhashree Kamila & Shri Sanjay Kumar Rana';
+            document.getElementById('input-bride-lineage').value = 'Granddaughter of Late Ratan Kumar Rana & Smt. Kamala Rana • Gopalgaon, Balasore, Odisha';
+            document.getElementById('input-groom-name').value = 'Kunal Roy';
+            document.getElementById('input-groom-bio').value = 'Only son of Smt. Pinkina Roy & Shri Dylan Roy, uniting two families with warmth, devotion, and joy.';
+            document.getElementById('input-groom-parents').value = 'Smt. Pinkina Roy & Shri Dylan Roy';
+            document.getElementById('input-groom-lineage').value = 'Of Kalinga Nagar, Bhubaneswar, Odisha';
+            document.getElementById('input-wedding-date-text').value = 'JANUARY 23 – 24, 2027';
+            document.getElementById('input-countdown-date').value = '2027-01-24T23:50';
+            document.getElementById('input-wedding-city').value = 'NOCCI RESIDENCY, KURUDA, BALASORE, ODISHA';
+            document.getElementById('input-main-venue').value = 'NOCCI Residency, Balasore';
+            document.getElementById('input-venue-address').value = 'Kuruda, Balasore, Odisha (Residence: Chunvati Road, Gopalgaon, Balasore)';
+            document.getElementById('input-contact-person').value = 'Shri Sanjay Kumar Rana';
+            document.getElementById('input-contact-phone').value = '+91 94370 72442';
+            liveUpdateInvitation();
+            showToast('Invitation reset to defaults');
+        }
+
+        // 7. Scroll Reveal Observer
+        function initScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            reveals.forEach(el => observer.observe(el));
+        }
+
+        // 8. Persistent Marriage Card (PDF) Upload, Download & Delete (IndexedDB + Blob URL Fallback)
+        const PDF_DB_NAME = 'ShubhaBibahaCardDB';
+        const PDF_STORE_NAME = 'marriageCards';
+        const PDF_RECORD_KEY = 'sumana_kunal_official_pdf';
+        let activeMarriageCardUrl = null;
+
+        function openCardPdfDb() {
+            return new Promise((resolve, reject) => {
+                if (!('indexedDB' in window)) {
+                    reject(new Error('IndexedDB unavailable'));
+                    return;
+                }
+                const request = indexedDB.open(PDF_DB_NAME, 1);
+                request.onupgradeneeded = (e) => {
+                    const db = e.target.result;
+                    if (!db.objectStoreNames.contains(PDF_STORE_NAME)) {
+                        db.createObjectStore(PDF_STORE_NAME);
+                    }
+                };
+                request.onsuccess = (e) => resolve(e.target.result);
+                request.onerror = (e) => reject(e.target.error);
+            });
+        }
+
+        async function saveCardPdfToDb(file) {
+            try {
+                const db = await openCardPdfDb();
+                return await new Promise((resolve, reject) => {
+                    const tx = db.transaction(PDF_STORE_NAME, 'readwrite');
+                    const store = tx.objectStore(PDF_STORE_NAME);
+                    store.put({
+                        blob: file,
+                        name: file.name || 'Sumana_Kunal_Wedding_Card.pdf',
+                        updatedAt: Date.now()
+                    }, PDF_RECORD_KEY);
+                    tx.oncomplete = () => resolve(true);
+                    tx.onerror = (e) => reject(e.target.error);
+                });
+            } catch (err) {
+                return false;
+            }
+        }
+
+        async function loadCardPdfFromDb() {
+            try {
+                const db = await openCardPdfDb();
+                return await new Promise((resolve, reject) => {
+                    const tx = db.transaction(PDF_STORE_NAME, 'readonly');
+                    const store = tx.objectStore(PDF_STORE_NAME);
+                    const req = store.get(PDF_RECORD_KEY);
+                    req.onsuccess = () => resolve(req.result || null);
+                    req.onerror = (e) => reject(e.target.error);
+                });
+            } catch (err) {
+                return null;
+            }
+        }
+
+        async function removeCardPdfFromDb() {
+            try {
+                const db = await openCardPdfDb();
+                return await new Promise((resolve, reject) => {
+                    const tx = db.transaction(PDF_STORE_NAME, 'readwrite');
+                    const store = tx.objectStore(PDF_STORE_NAME);
+                    store.delete(PDF_RECORD_KEY);
+                    tx.oncomplete = () => resolve(true);
+                    tx.onerror = (e) => reject(e.target.error);
+                });
+            } catch (err) {
+                return false;
+            }
+        }
+
+        function triggerMarriageCardUpload() {
+            const input = document.getElementById('marriage-card-pdf-input');
+            if (input) input.click();
+        }
+
+        function renderMarriageCardUi(blobUrl, fileName) {
+            const footerUploadBtn = document.getElementById('footer-upload-card-btn');
+            const footerDownloadGroup = document.getElementById('footer-download-card-group');
+            const footerDownloadLink = document.getElementById('footer-download-card-link');
+            const footerDownloadLabel = document.getElementById('footer-download-card-label');
+
+            const drawerStatus = document.getElementById('drawer-pdf-status');
+            const drawerUploadBtn = document.getElementById('drawer-upload-card-btn');
+            const drawerDownloadLink = document.getElementById('drawer-download-card-link');
+            const drawerDeleteBtn = document.getElementById('drawer-delete-card-btn');
+
+            if (blobUrl) {
+                const safeName = fileName || 'Sumana_Kunal_Wedding_Card.pdf';
+                if (footerUploadBtn) footerUploadBtn.classList.add('hidden');
+                if (footerDownloadGroup) {
+                    footerDownloadGroup.classList.remove('hidden');
+                    footerDownloadGroup.classList.add('inline-flex');
+                }
+                if (footerDownloadLink) {
+                    footerDownloadLink.href = blobUrl;
+                    footerDownloadLink.setAttribute('download', safeName);
+                }
+                if (footerDownloadLabel) {
+                    footerDownloadLabel.textContent = 'Download Marriage Card (PDF)';
+                }
+
+                if (drawerStatus) {
+                    drawerStatus.textContent = `Active card: "${safeName}" — available for guests to download in the footer until deleted.`;
+                }
+                if (drawerUploadBtn) drawerUploadBtn.classList.add('hidden');
+                if (drawerDownloadLink) {
+                    drawerDownloadLink.href = blobUrl;
+                    drawerDownloadLink.setAttribute('download', safeName);
+                    drawerDownloadLink.classList.remove('hidden');
+                    drawerDownloadLink.classList.add('inline-flex');
+                }
+                if (drawerDeleteBtn) {
+                    drawerDeleteBtn.classList.remove('hidden');
+                    drawerDeleteBtn.classList.add('inline-flex');
+                }
+            } else {
+                if (footerUploadBtn) footerUploadBtn.classList.remove('hidden');
+                if (footerDownloadGroup) {
+                    footerDownloadGroup.classList.add('hidden');
+                    footerDownloadGroup.classList.remove('inline-flex');
+                }
+                if (footerDownloadLink) footerDownloadLink.href = '#';
+
+                if (drawerStatus) {
+                    drawerStatus.textContent = 'No marriage card PDF uploaded yet. Upload a PDF to enable guest downloads in the footer.';
+                }
+                if (drawerUploadBtn) drawerUploadBtn.classList.remove('hidden');
+                if (drawerDownloadLink) {
+                    drawerDownloadLink.classList.add('hidden');
+                    drawerDownloadLink.classList.remove('inline-flex');
+                    drawerDownloadLink.href = '#';
+                }
+                if (drawerDeleteBtn) {
+                    drawerDeleteBtn.classList.add('hidden');
+                    drawerDeleteBtn.classList.remove('inline-flex');
+                }
+            }
+        }
+
+        async function handleMarriageCardUpload(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+
+            const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+            if (!isPdf) {
+                showToast('Please select a valid PDF file (.pdf)');
+                event.target.value = '';
+                return;
+            }
+
+            if (activeMarriageCardUrl) {
+                URL.revokeObjectURL(activeMarriageCardUrl);
+            }
+            activeMarriageCardUrl = URL.createObjectURL(file);
+
+            await saveCardPdfToDb(file);
+            renderMarriageCardUi(activeMarriageCardUrl, file.name);
+            showToast(`"${file.name}" uploaded! Download button is now active.`);
+            event.target.value = '';
+        }
+
+        async function deleteMarriageCardPdf() {
+            if (activeMarriageCardUrl) {
+                URL.revokeObjectURL(activeMarriageCardUrl);
+                activeMarriageCardUrl = null;
+            }
+            await removeCardPdfFromDb();
+            renderMarriageCardUi(null, null);
+            showToast('Uploaded Marriage Card PDF removed.');
+        }
+
+        async function restorePersistedMarriageCard() {
+            const savedRecord = await loadCardPdfFromDb();
+            if (savedRecord && savedRecord.blob) {
+                if (activeMarriageCardUrl) {
+                    URL.revokeObjectURL(activeMarriageCardUrl);
+                }
+                activeMarriageCardUrl = URL.createObjectURL(savedRecord.blob);
+                renderMarriageCardUi(activeMarriageCardUrl, savedRecord.name);
+            } else {
+                renderMarriageCardUi(null, null);
+            }
+        }
+
+        // Initialize on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            if (document.getElementById('envelope-gate')) {
+                document.body.classList.add('overflow-hidden');
+            }
+            createLotusPetals();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            initScrollReveal();
+            renderMemorySlider();
+            initSliderInteractions();
+            startAutoplayTimer();
+            restorePersistedMarriageCard();
+        });
+    </script>
+</body>
+</html>
